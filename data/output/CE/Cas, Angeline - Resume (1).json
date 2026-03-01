@@ -1,0 +1,115 @@
+{
+    "name": "ANGELINE CAS",
+    "contact_information": {
+        "phone": "09563777960",
+        "email": "angelinecas.2022@gmail.com",
+        "linkedin": "www.linkedin.com/in/angeline-cas",
+        "address": "Sto. Tomas Batangas"
+    },
+    "professional_summary": "Registered Civil Engineer with expertise in Construction Management. Skilled in managing projects, ensuring quality, budget, and timeline adherence. Experienced in team coordination, problem-solving, and safety compliance. Strong in resource management and communication. Seeking to apply expertise in delivering successful engineering projects.",
+    "work_experience": [
+        {
+            "title": "CONSTRUCTION MANAGEMENT OFFICER",
+            "company": "ABOITIZ LAND INC.",
+            "dates": "MAR 2024 - PRESENT",
+            "responsibilities": [
+                "Developed and implemented method statements and work instructions for construction activities.",
+                "Maintained accurate records and reports on quality and workmanship to meet project specifications.",
+                "Prepared and submitted project status reports and progress updates for senior management and project stakeholders.",
+                "Supervised assigned projects, ensuring completion within the approved schedule, budget, and scope while maintaining health and safety standards.",
+                "Managed contractor inquiries and concerns through SRF and RFI during the construction phase.",
+                "Evaluated billing requests and assessed Extension of Time (EOT) applications.",
+                "Issued Notices of Delay (NOD) and Non-Conformance Reports (NCR) to ensure compliance with project requirements.",
+                "Monitored manpower allocation and tracked weekly and monthly project accomplishments.",
+                "Coordinated with cross-functional teams, including QAS, TSG, CST, PDMG, Survey, and QS, to streamline project execution."
+            ]
+        },
+        {
+            "title": "PROJECT ASSOCIATE, SITE OFFICE ENGINEER",
+            "company": "ABOITIZ LAND INC.",
+            "dates": "SEP 2023 - MAR 2024",
+            "responsibilities": [
+                "Assisted with OSM and office supplies requests, including PR creation and EAS filing.",
+                "Supported OSM and office supplies delivery coordination.",
+                "Coordinated with SCMT for material requests, deliveries, and supply management.",
+                "Maintained safekeeping of DRs and other critical hardcopy documents.",
+                "Assisted with Building and Occupancy Permit applications.",
+                "Routed documents such as SRFs, RFIs, and FIs for review and approval.",
+                "Updated and monitored document status and progress.",
+                "Verified documents and requirements for billing submission and processing.",
+                "Coordinated POC submissions and validations on the NOAH System with contractors and CMOs."
+            ]
+        },
+        {
+            "title": "ARCHITECTURAL ENGINEER",
+            "company": "MDC CONCRETE INC.",
+            "dates": "JAN - SEP 2023",
+            "responsibilities": [
+                "Prepared and managed detailed daily, weekly, and monthly plans for PBU finishing movements from QC1 to QC6.",
+                "Monitored and tracked PBU finishing progress using Procore and Power BI, ensuring timely project completion.",
+                "Supervised and inspected fit-out installations, including waterproofing, water ponding tests, tiling, painting, M&E systems, mechanical and plumbing, and carpentry works.",
+                "Ensured all architectural finishes and testing met QA/QC standards prior to delivery."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "institution": "BATANGAS STATE UNIVERSITY - ALANGILAN (THE NATIONAL ENGINEERING UNIVERSITY)",
+            "degree": "BACHELOR OF SCIENCE IN CIVIL ENGINEERING | MAJOR IN STRUCTURAL ENGINEERING",
+            "dates": "2018-2022",
+            "achievements": [
+                "Consistently recognized as a Top Student from Elementary to Senior High School."
+            ]
+        }
+    ],
+    "skills": {
+        "technical_skills": {
+            "engineering_design_software": [
+                "AutoCAD",
+                "SketchUp",
+                "Primavera",
+                "STAAD Pro",
+                "ETABS"
+            ],
+            "cost_estimation": [
+                "Construction cost estimation",
+                "Quantity takeoff"
+            ],
+            "project_management": [
+                "Project coordination",
+                "Scheduling",
+                "Maintaining accurate monitoring reports"
+            ],
+            "software_proficiency": [
+                "Microsoft Office Suite (Word, Excel, PowerPoint)",
+                "Google Workspace (Docs, Sheets, Slides)",
+                "Procore",
+                "Power BI"
+            ]
+        },
+        "soft_skills": [
+            "Team coordination",
+            "Problem-solving",
+            "Safety compliance",
+            "Resource management",
+            "Communication"
+        ]
+    },
+    "certifications": [
+        {
+            "name": "SAFETY OFFICER 1 BASIC OCCUPATIONAL SAFETY & HEALTH TRAINING (BOSH)",
+            "issuing_body": "MDC Safety & Quality Training Organization (QES Division)",
+            "date_issued": "OCTOBER 2021"
+        },
+        {
+            "name": "REGISTERED CIVIL ENGINEER",
+            "issuing_body": "Professional Regulation Commission (PRC)",
+            "date_issued": "N/A (Professional License/Registration)"
+        },
+        {
+            "name": "SAFETY OFFICER 2 40 - HOUR CONSTRUCTION OCCUPATION SAFETY AND HEALTH (COSH) VIRTUAL TRAINING COURSE",
+            "issuing_body": "Salus Consultancy Services, Salus Training Organization",
+            "date_issued": "NOVEMBER 2022"
+        }
+    ]
+}

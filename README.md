@@ -1,19 +1,70 @@
-# Data-Extraction-from-PDF-files-of-Resume
+# Resume Data Extraction from PDF Files
 
-### Author: 
+Extract structured data from PDF resumes using OCR and LLM-based approaches.
+
+## Author
 A. N. M. Sajedul Alam
 
-### Goal: 
-Data Extraction from PDF files of Resume
+## Features
 
-### Important Details:
+- **OCR Pipeline**: Uses EasyOCR + spaCy NER for text extraction and entity recognition
+- **LLM Pipeline**: Uses Google Gemini API for semantic extraction to JSON format
+- Outputs structured YAML/JSON suitable for HR systems
 
-a) Implemented on 6 different resumes randomly collected from web <br />
-b) Used poppler utils for manipulating PDF files and converting them to other formats <br />
-c) Used pdf2image and easyocr for converting pdf to image and for optical character recognition <br />
-d) Used spacy for doing advanced natural language processing tasks and pillow's imageDraw module for getting simple 2D graphics for image objects <br />
-e) Worked only with resumes written in English Language <br />
+## Project Structure
 
-### Attention:
+```
+├── src/                    # Source code
+│   ├── ocr_pipeline.py     # OCR-based extraction
+│   ├── gemini_pipeline.py  # Gemini LLM-based extraction
+│   └── __init__.py
+├── notebooks/              # Jupyter notebooks
+│   └── analysis.ipynb      # Development and analysis notebook
+├── data/
+│   ├── input/              # Input PDF resumes
+│   └── output/             # Extracted data (JSON/YAML)
+├── logs/                   # Application logs
+├── docs/                   # Documentation
+│   └── ARCHITECTURE.md     # Detailed architecture docs
+├── .env.example            # Environment template
+└── requirements.txt        # Python dependencies
+```
 
-All the resumes were webscraped randomly from web. Author will not be liable for any future misuse.
+## Setup
+
+1. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   python -m spacy download en_core_web_sm
+   ```
+
+2. **Install Poppler** (required for PDF to image conversion):
+   - Windows: Download from [poppler releases](https://github.com/osber/poppler/releases)
+   - macOS: `brew install poppler`
+   - Linux: `apt-get install poppler-utils`
+
+3. **Configure API key** (for Gemini pipeline):
+   ```bash
+   cp .env.example .env
+   # Edit .env and add your GEMINI_API_KEY
+   ```
+
+## Usage
+
+### OCR Pipeline
+```python
+from src.ocr_pipeline import main
+results = main('path/to/resume.pdf')
+```
+
+### Gemini Pipeline
+```python
+from src.gemini_pipeline import process_cvs
+process_cvs()  # Processes all PDFs in data/input/
+```
+
+## Important Notes
+
+- Works only with English language resumes
+- Sample resumes are collected from the web for testing purposes
+- See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for detailed architecture documentation

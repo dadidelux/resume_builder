@@ -1,0 +1,180 @@
+{
+    "contact_information": {
+        "name": "BLESSIE VILLENA",
+        "phone_numbers": [
+            "+63-977-852-0901",
+            "+63-933-856-8088"
+        ],
+        "email": "blessievillena@gmail.com",
+        "location": "Lipa City, Batangas"
+    },
+    "professional_summary": "With 15 years of diverse experience across Sales, Marketing, and Customer Service, I've excelled as a Bank Officer, Branch Manager at a Telco company, and Call Center Supervisor. My track record includes successfully supervising staff, implementing innovative strategies, and spearheading dynamic training programs to elevate team performance. I bring a proven ability to streamline operations, drive revenue growth, and exceed customer expectations. Eager to leverage my multifaceted skill set to drive impactful results in your organization. In my free time, I relish bonding with my family over movie nights on Netflix, creating moments of laughter and togetherness. Additionally, we love exploring new culinary delights by enjoying meals together at our favorite restaurants, savoring delicious food while strengthening our family bonds.",
+    "work_experience": [
+        {
+            "company": "PJ FENUI REAL ESTATE GROUP (PART TIME)",
+            "title": "EXECUTIVE VIRTUAL ASSISTANT",
+            "dates": "FEB 2024 - MARCH 2025",
+            "responsibilities": [
+                "Successfully managed executive calendars and provided proactive administrative support.",
+                "Proficiently handled confidential correspondence, conducted thorough research, and facilitated efficient communication between clients, contributing to streamlined decision-making processes.",
+                "Performed other tasks like Social Media management, website maintenance, graphic designs and video editing."
+            ]
+        },
+        {
+            "company": "PERFUME PLAYGROUND (FREELANCE)",
+            "title": "CONTENT COORDINATOR",
+            "dates": "NOV 2022 - FEB 2024",
+            "responsibilities": [
+                "Content planning, creation, publishing, and management.",
+                "Posted contents for two social media accounts everyday."
+            ]
+        },
+        {
+            "company": "VIRTUDESK",
+            "title": "EXECUTIVE VIRTUAL ASSISTANT \u2013 REAL ESTATE",
+            "dates": "NOV 2021 - NOV 2022",
+            "responsibilities": [
+                "Managed schedules and social media, coordinated property viewings, organized documents, and provided administrative support to ensure smooth operations for agents and clients alike."
+            ]
+        },
+        {
+            "company": "LUZON DEVELOPMENT BANK",
+            "title": "BRANCH MANAGER",
+            "dates": "JUNE 2021 - NOV 2021",
+            "responsibilities": [
+                "Performed the overall management of the branch business development operations to include deposit and loan generation.",
+                "Achieved 80% rate in deposit and loan products."
+            ]
+        },
+        {
+            "company": "EASTWEST BANK",
+            "title": "BUSINESS DEVELOPMENT SALES OFFICER",
+            "dates": "SEPT 2019 - MAY 2021",
+            "responsibilities": [
+                "Contributed to the overall sales acquisition and customer service strategy of the store focused on the acquisition of new to bank clients by selling all deposit products, bancassurance and all types of loans and services in order to increase the product-to-client ratio of the bank.",
+                "Achieved 110% rate in deposit and insurance products."
+            ]
+        },
+        {
+            "company": "BPI-PHILAM LIFE ASSURANCE CORP.",
+            "title": "BANCASSURANCE SALES EXECUTIVE",
+            "dates": "MAY 2018 - AUG 2019",
+            "responsibilities": [
+                "Performed cross-sell and upsell BPI-Philam products to BPI customers.",
+                "Achieved 120% rate in insurance products."
+            ]
+        },
+        {
+            "company": "SUN CELLULAR",
+            "title": "BRANCH MANAGER",
+            "dates": "SEPT 2011 - MAY 2018",
+            "responsibilities": [
+                "Handled all operational aspects including distribution, customer service, human resources, administration, and sales in accordance with the company\u2019s objectives.",
+                "Achieved more than 100% targets in Postpaid and Prepaid products."
+            ]
+        },
+        {
+            "company": "STONYHURST SOUTHVILLE INTERNATIONAL SCHOOL",
+            "title": "TEACHER",
+            "dates": "APR 2010 - SEPT 2011",
+            "responsibilities": [
+                "Prepared lesson plans and educated students from levels one to ten.",
+                "Assigned homework, graded tests, and documented progress."
+            ]
+        },
+        {
+            "company": "TELETECH CUSTOMER CARE MANAGEMENT (PHILS) INC.",
+            "title": "OPERATIONS SUPERVISOR",
+            "dates": "AUG 2006 - DEC 2009",
+            "responsibilities": [
+                "Led and inspired a team of sales agents to deliver excellent levels of individual/team performance and customer satisfaction.",
+                "Consistent as one of the top technical support teams."
+            ]
+        },
+        {
+            "company": "BREDO MARKETING AND GENERAL MERCHANDISE",
+            "title": "EDP HEAD",
+            "dates": "APR 2005 - APR 2006",
+            "responsibilities": [
+                "Designed and implemented an inventory tracking system for optimized inventory control procedures."
+            ]
+        },
+        {
+            "company": "CARMEL SCHOOL OF BATANGAS",
+            "title": "TEACHER",
+            "dates": "JUNE 2003 - APR 2005",
+            "responsibilities": [
+                "Prepared lesson plans and educated students from levels one to ten.",
+                "Assigned homework, graded tests, and documented progress."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "institution": "UNIVERSITY OF BATANGAS",
+            "degree": "BACHELOR\u2019S DEGREE, COMPUTER SCIENCE",
+            "dates": "1998 - 2002"
+        }
+    ],
+    "skills": {
+        "task_expertise": [
+            "Client Service Management",
+            "Database Management",
+            "Social Media Management",
+            "Transaction Coordination",
+            "Sales / Lead Generation",
+            "Email and Calendar Management",
+            "Graphics Designing / Video Editing",
+            "Project Management"
+        ],
+        "tools_proficiency": {
+            "social_media_management": [
+                "Hootsuite",
+                "Planoly",
+                "Realestatecontent.ai"
+            ],
+            "website_management": [
+                "WordPress",
+                "Placester"
+            ],
+            "email_management": [
+                "Mailchimp",
+                "BombBomb",
+                "Google Mail",
+                "Outlook",
+                "TPMC"
+            ],
+            "graphic_design": [
+                "Canva",
+                "Adobe Photoshop"
+            ],
+            "video_editing": [
+                "Filmora",
+                "Veed Create"
+            ],
+            "project_management": [
+                "Monday.com",
+                "Trello"
+            ],
+            "communication": [
+                "Zoom",
+                "WeChat",
+                "Slack",
+                "Ring Central",
+                "Skype",
+                "Viber",
+                "Threads"
+            ],
+            "administrative_tools": [
+                "MS Applications",
+                "Google Applications"
+            ],
+            "cr_ms": [
+                "Pipedrive",
+                "Dotloop",
+                "Follow Up Boss"
+            ]
+        }
+    },
+    "certifications": []
+}

@@ -1,0 +1,101 @@
+{
+    "contact_information": {
+        "name": "Tricia Isobelle C. Ilumba",
+        "phone_numbers": [
+            "09275010362"
+        ],
+        "email": "triciaisobelle8@gmail.com",
+        "address": "1st Street, San Sebastian Village, Tanauan City, Batangas, 4232"
+    },
+    "professional_title": "Registered Medical Technologist / Medical Laboratory Scientist (ASCP)",
+    "professional_summary": null,
+    "work_experience": [
+        {
+            "company": "San Lazaro Hospital",
+            "title": "Intern",
+            "dates": "March 2023 \u2013 September 2023",
+            "responsibilities": [
+                "Performed blood collection and applied proper specimen handling.",
+                "Utilized various machines to perform tests in different laboratory sections such as Clinical Chemistry, Hematology, Blood Bank, Serology, Clinical Microscopy, Microbiology, Histopathology, Direct Sputum Smear Microscopy, rHIVda, and STD AIDS Cooperative Center Laboratory."
+            ]
+        },
+        {
+            "company": "Rizal Medical Center",
+            "title": "Intern",
+            "dates": "September 2022 \u2013 March 2023",
+            "responsibilities": [
+                "Performed blood collection and applied proper specimen handling.",
+                "Utilized various machines to perform tests in different laboratory sections such as Clinical Chemistry, Hematology, Blood Bank, Serology, Clinical Microscopy, Microbiology, Histopathology."
+            ]
+        },
+        {
+            "company": "Red Cross\u2013 Tanauan Chapter",
+            "title": "Volunteer",
+            "dates": "2021",
+            "responsibilities": [
+                "Performed blood donor screening and donor phlebotomy."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "institution": "First Asia Institute of Technology and Humanities",
+            "degree": "Bachelor of Science in Medical Laboratory Science",
+            "dates": "2019-2023",
+            "notes": "Cum Laude"
+        }
+    ],
+    "skills": {
+        "technical_skills": [
+            "In-depth knowledge of diagnostic laboratory processes",
+            "Quality control",
+            "Pre-analytical procedures",
+            "Analytical procedures",
+            "Post-analytical procedures",
+            "Blood collection",
+            "Specimen handling",
+            "Clinical Chemistry",
+            "Hematology",
+            "Blood Bank",
+            "Serology",
+            "Clinical Microscopy",
+            "Microbiology",
+            "Histopathology",
+            "Direct Sputum Smear Microscopy",
+            "rHIVda",
+            "STD AIDS Cooperative Center Laboratory",
+            "Blood donor screening",
+            "Donor phlebotomy"
+        ],
+        "soft_skills": [
+            "Good communication skills",
+            "High ethical standards"
+        ]
+    },
+    "certifications": [
+        {
+            "name": "Registered Medical Technologist / Medical Laboratory Scientist",
+            "issuer": "ASCP",
+            "date": null
+        },
+        {
+            "name": "Phlebotomy Training",
+            "issuer": "Zafire Distributions, Inc.",
+            "date": null
+        }
+    ],
+    "references": [
+        {
+            "name": "Michael James Z. Lat",
+            "title": "Faculty",
+            "organization": "FAITH Colleges",
+            "contact": "09278928818"
+        },
+        {
+            "name": "Myra Dimpna P. Carino",
+            "title": "Training Coordinator",
+            "organization": "San Lazaro Hospital",
+            "contact": "09065136226"
+        }
+    ]
+}

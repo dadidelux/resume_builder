@@ -1,0 +1,74 @@
+{
+    "personal_information": {
+        "name": "GEMMARIS DE CASTRO KASILAG",
+        "phone": "0938-5789-557",
+        "email": "decastrogemmarism@gmail.com",
+        "address": "Block 46 Lot 3 Bella Vita Anilao Lipa City 4217"
+    },
+    "professional_summary": "I am a punctual and motivated individual who is able to work in a busy environment and produce high standards of work. I am an excellent team worker and am able to take instructions from all levels and build up good working relationships with all colleagues. I am flexible, reliable and possess excellent time keeping skills. I am an enthusiastic, self-motivated, reliable, responsible and hard working person. I am a mature team worker and adaptable to all challenging situations. I am able to work well both in a team environment as well as using own initiative. I am able to work well under pressure and adhere to strict deadlines.",
+    "work_experience": [
+        {
+            "company": "Philippine National Bank",
+            "title": "Internship",
+            "start_date": "January 2023",
+            "end_date": "Present",
+            "responsibilities": []
+        },
+        {
+            "company": "Sales and Service Association",
+            "title": "Sales and Service Professional",
+            "start_date": "February 2018",
+            "end_date": "October 2022",
+            "responsibilities": [
+                "Focused on customer interaction, sales, and support within a retail or service-oriented environment.",
+                "Responsible for assisting customers with purchases, addressing inquiries, resolving issues, and maintaining a positive customer experience."
+            ]
+        },
+        {
+            "company": "Bangko Kabayan Inc - A Private Development Bank",
+            "title": "New Accounts/Teller",
+            "start_date": "May 2014",
+            "end_date": "February 2018",
+            "responsibilities": [
+                "Handle transactions for customers, including check cashing, deposits, withdrawals, transfers, loan payments, cashier\u2019s checks, and opening and closing of account.",
+                "Identify customer needs, provide information on new products and services, and direct customers to branch representatives as needed."
+            ]
+        },
+        {
+            "company": "Columbia Foods Corporation",
+            "title": "Internship",
+            "start_date": "November 2012",
+            "end_date": "March 2013",
+            "responsibilities": []
+        }
+    ],
+    "education": [
+        {
+            "institution": "De La Salle-Lipa",
+            "degree": "BSBA-MARKETING MANAGEMENT",
+            "start_year": "2009",
+            "end_year": "2013"
+        },
+        {
+            "institution": "Saint James Academy",
+            "degree": "SECONDARY EDUCATION",
+            "start_year": "2004",
+            "end_year": "2009"
+        }
+    ],
+    "skills": {
+        "technical_skills": [
+            "Digital Marketing"
+        ],
+        "soft_skills": [
+            "Management Skills",
+            "Creativity",
+            "Negotiation",
+            "Critical Thinking",
+            "Leadership",
+            "English (Fluent)",
+            "Filipino (Fluent)"
+        ]
+    },
+    "certifications": []
+}

@@ -1,0 +1,119 @@
+{
+    "personal_information": {
+        "name": "YZABELLA KATE GABRIELLE S. VIRTUCIO",
+        "email": "yzabellavirtucio@gmail.com",
+        "phone": "(0916) 541- 3676",
+        "address": "127 Lalayat, San Jose, Batangas"
+    },
+    "professional_summary": "To seek an opportunity as a registered medical technologist at a respected institution, where I can utilize and apply my knowledge and clinical experience of medical laboratory science to future healthcare professionals through delivering quality education, incorporating modern laboratory practices, and fostering a collaborative learning environment.",
+    "work_experience": [
+        {
+            "title": "Medical Technology Intern",
+            "company": "Jose R. Reyes Memorial Medical",
+            "location": "Rizal Ave, Santa Cruz, Manila",
+            "start_date": "March 2024",
+            "end_date": "September 2024",
+            "responsibilities": [
+                "Gained practical experience in a medical laboratory setting, covering various disciplines such as hematology, microbiology, blood banking, immunology, serology, chemistry, histopathology, and clinical microscopy.",
+                "Assisted in specimen collection, handling, processing, and laboratory equipment operation.",
+                "Applied knowledge of laboratory safety and management principles."
+            ]
+        },
+        {
+            "title": "Medical Technology Intern",
+            "company": "San Antonio Life Care Hospital",
+            "location": "San Pascual, Batangas",
+            "start_date": "September 2023",
+            "end_date": "January 2024",
+            "responsibilities": [
+                "Gained practical experience in a medical laboratory setting, covering various disciplines such as hematology, microbiology, blood banking, immunology, serology, chemistry, histopathology, and clinical microscopy.",
+                "Assisted in specimen collection, handling, processing, and laboratory equipment operation.",
+                "Applied knowledge of laboratory safety and management principles."
+            ]
+        },
+        {
+            "title": "Phlebotomy Trainee",
+            "company": "San Jose Batangas District Hospital",
+            "start_date": "July 2022",
+            "end_date": "August 2022",
+            "responsibilities": [
+                "Underwent training in phlebotomy techniques and procedures.",
+                "Practiced specimen collection and patient interaction in a clinical setting."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "institution": "Lyceum of the Philippines University \u2013 Batangas",
+            "degree": "Bachelor of Science in Medical Laboratory Science",
+            "start_date": "August 2020",
+            "end_date": "September 2024",
+            "honors": [
+                "Dean's Lister (A.Y. 2020-2022)"
+            ]
+        },
+        {
+            "institution": "De La Salle Lipa",
+            "degree": "SHS - Science, Technology, Engineering and Mathematics",
+            "start_date": "2018",
+            "end_date": "2020",
+            "honors": [
+                "Consistent With Honors (A.Y. 2018 \u2013 2020)"
+            ]
+        },
+        {
+            "institution": "St. Anthony Montessori",
+            "degree": "Junior High School",
+            "start_date": "2016",
+            "end_date": "2018",
+            "honors": [
+                "Consistent With Honors \u2013 With High Honors"
+            ]
+        },
+        {
+            "institution": "Pinagbayanan Elementary School",
+            "degree": "Primary Education",
+            "start_date": "2008",
+            "end_date": "2014",
+            "honors": [
+                "Class Valedictorian",
+                "Consistent Honor Student"
+            ]
+        }
+    ],
+    "skills": {
+        "technical_skills": [
+            "Phlebotomy",
+            "Hematology testing",
+            "Microbiology testing",
+            "Blood banking procedures",
+            "Immunology testing",
+            "Serology testing",
+            "Chemistry testing",
+            "Histopathology",
+            "Clinical microscopy",
+            "Specimen collection, handling, and processing",
+            "Laboratory safety and management",
+            "Laboratory equipment operation",
+            "Data analysis and interpretation",
+            "Instructional skills"
+        ],
+        "soft_skills": [
+            "Time management",
+            "Keen attention to detail and accuracy",
+            "Strong interpersonal skills",
+            "Patience",
+            "Empathy",
+            "Adaptability",
+            "Commitment to professional development",
+            "Clear and effective verbal communication",
+            "Clear and effective written communication"
+        ]
+    },
+    "certifications": [
+        {
+            "name": "Diploma in Phlebotomy",
+            "distinction": "With Distinction"
+        }
+    ]
+}

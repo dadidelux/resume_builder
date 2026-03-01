@@ -1,0 +1,99 @@
+{
+    "personal_information": {
+        "name": "Rhealyn Deapera",
+        "title": "RMT (Registered Medical Technologist)",
+        "contact_information": {
+            "email": "rheadeapera2501@gmail.com",
+            "phone": "+639091064162",
+            "location": "Lucban, Quezon, Philippines"
+        }
+    },
+    "professional_summary": "To obtain a position as a Medical Technologist where I can utilize my expertise in laboratory diagnostics, analytical skills, and attention to detail to contribute to accurate patient results, support clinical decision-making, and uphold high standards of healthcare service.",
+    "work_experience": [
+        {
+            "company": "Dr. Jose N. Rodriguez Memorial Hospital and Sanitarium",
+            "title": "Clinical Intern Training",
+            "location": "Saint Joseph Avenue, Tala, Caloocan",
+            "dates": "July 2023 - January 2024",
+            "responsibilities": [
+                "Participated in Phlebotomy Seminar",
+                "Participated in Organ Advocacy Seminar"
+            ]
+        },
+        {
+            "company": "James L. Gordon Memorial Hospital",
+            "title": "Clinical Intern Training",
+            "location": "1 Perimeter Rd, Olongapo, Zambales",
+            "dates": "February 2024 - July 2024",
+            "responsibilities": []
+        },
+        {
+            "company": "Firestone Consulting",
+            "title": "Virtual Assistant",
+            "location": "Sydney, Australia",
+            "dates": "January 2022 \u2013 October 2022",
+            "responsibilities": [
+                "Specialized in remote administrative support",
+                "Managed email correspondences and appointment scheduling for potential clients",
+                "Proficient in lead qualification and email outreach",
+                "Strong command of digital tools and platforms for efficient remote communication and workflow"
+            ]
+        }
+    ],
+    "education": [
+        {
+            "institution": "Centro Escolar University",
+            "degree": "Bachelor of Science in Medical Technology",
+            "location": "Sampaloc, Manila",
+            "dates": "July 2020 - July 2024",
+            "awards": [
+                "President\u2019s Lister (1st and 2nd year)",
+                "Dean\u2019s Lister (3rd year)"
+            ]
+        },
+        {
+            "institution": "Calayan Educational Foundation Inc.",
+            "degree": "Science, Technology, Engineering & Mathematics (STEM Track)",
+            "location": "Lucena City, Quezon",
+            "dates": "2018 - 2020",
+            "awards": [
+                "Awarded with High Honors"
+            ]
+        }
+    ],
+    "skills": {
+        "technical_skills": [
+            "Microsoft Office Suite (Word, Excel, PowerPoint)",
+            "Google Application (Docs, Sheets, Slides, Meet)",
+            "Data Entry and Documentation (Microsoft Office suite, Google Application, Canva)",
+            "Communication Tools (Phone, Email, Zoom, Skype, GMeet)"
+        ],
+        "soft_skills": [
+            "Customer Service Skills",
+            "Excels in high-pressure clinical and regulatory settings, leading complex medtech projects with precision and professionalism",
+            "Skilled in driving technology adoption through strategic negotiation with compassion and strong healthcare partnerships",
+            "Makes informed, strategic decisions by aligning clinical, regulatory, and market insights",
+            "Communicates complex data clearly to diverse audiences, including clinicians, regulators, and executives"
+        ],
+        "laboratory_skills": [
+            "Phlebotomy",
+            "Microscopy"
+        ],
+        "operational_skills": [
+            "Selectra Pro S",
+            "Sysmex XN-550",
+            "Architect i1000SR",
+            "Caretium KH-101",
+            "Mindray BS-240"
+        ]
+    },
+    "certifications": [
+        {
+            "name": "Medical Technology Licensure Examination Passer",
+            "date": "March 2025"
+        },
+        {
+            "name": "BioRisk Association of the Philippines 2015, Inc. (BRAP2015)"
+        }
+    ]
+}

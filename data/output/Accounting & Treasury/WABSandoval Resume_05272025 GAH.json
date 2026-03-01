@@ -1,0 +1,111 @@
+{
+    "personal_information": {
+        "name": "Wendy Aurelia B. Sandoval",
+        "phone": "0917-5044049",
+        "email": "wbs111272@gmail.com",
+        "address": "Tibig, Lipa City"
+    },
+    "professional_summary": "Seasoned professional with extensive experience in Payroll management, payroll & benefits processing, auditing, general accounting & bookkeeping, banking, credit management and administrative functions. Holds CPA and CPP\u00ae certifications.",
+    "work_experience": [
+        {
+            "title": "Assistant Professor Lecturer (Part Timer)",
+            "company": "STI College",
+            "location": "Batangas City",
+            "start_date": "July 2024",
+            "end_date": "Present",
+            "responsibilities": [
+                "Conducts lectures to Tertiary students on Managerial Accounting, Intermediate Accounting and Auditing.",
+                "Handles review of students taking the qualifying comprehensive examination."
+            ]
+        },
+        {
+            "title": "Senior Payroll Manager",
+            "company": "SM Retail Inc.",
+            "location": "Pasay City / Batangas City",
+            "start_date": "January 2022",
+            "end_date": "May 2022",
+            "responsibilities": [
+                "Responsible for the payroll and benefits processing of SM Group of Companies based in the province of Batangas, Laguna, Quezon, MIMAROPA and Bicol Region.",
+                "Includes audit of all payroll transactions and results.",
+                "Functions also include government remittances, employee benefits processings (SSS, Philhealth, HDMF), EGOV payments, liaison and coordination with government agencies."
+            ]
+        },
+        {
+            "title": "Finance and Administrative Manager",
+            "company": "Shopping Center Management Corporation (SM Supermalls)",
+            "location": "Pasay City / Batangas City",
+            "start_date": "January 2006",
+            "end_date": "December 2021",
+            "responsibilities": [
+                "Responsible in the payroll & benefits processing of SM Department Stores and SM Affiliate companies in CALABARZON, MIMAROPA and Bicol Region.",
+                "Includes audit and checking of payroll documents, sending of deposit files to the Bank, releasing of Final Pay and benefits to separated employees.",
+                "Handles benefits processing and works as Liaison Officer to various government agencies.",
+                "Handles Credit functions in the area which includes marketing for prospective of SM Credit Partners, checks billing to partners, affiliates and remittance to different stores.",
+                "Handles and checks trial balance preparation, cash position reports, journal voucher and other reports required from time to time."
+            ]
+        },
+        {
+            "title": "Accounting Manager",
+            "company": "Madison Shopping Plaza Inc. (SM Department Store)",
+            "location": null,
+            "start_date": "October 2004",
+            "end_date": "January 2006",
+            "responsibilities": [
+                "Handles branch books and financial reports preparation for management use and submission to government agencies.",
+                "Handles expense monitoring and other related accounting functions.",
+                "Checks tax computation.",
+                "Supervises daily audit of stores transactions.",
+                "Alternate payroll and benefits processor."
+            ]
+        },
+        {
+            "title": "Assistant Manager",
+            "company": "Bank of the Philippine Islands",
+            "location": "Makati City / Batangas City",
+            "start_date": "September 1993",
+            "end_date": "October 2004",
+            "responsibilities": [
+                "Handled supervisory functions related to branch banking operations such as tellering section, new accounts section, sundries, distributing and accounting.",
+                "Manages the cash servicing requirements of branches in Batangas area.",
+                "Directly oversees branch books and balancing of related accounts.",
+                "Handles ATM cash servicing in the area."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "institution": "Batangas State University",
+            "degree": "Master of Business Administration",
+            "graduation_year": "1998"
+        },
+        {
+            "institution": "University of Batangas",
+            "degree": "Bachelor of Science in Commerce / Major in Accounting",
+            "graduation_year": "1992"
+        }
+    ],
+    "skills": {
+        "technical_skills": [
+            "General Accounting & Bookkeeping",
+            "Audit",
+            "Payroll & Benefits Processing",
+            "Administrative Function",
+            "Banking, Treasury, Credit Management"
+        ],
+        "software_proficiencies": [
+            "Xero",
+            "Quickbooks"
+        ],
+        "languages": [
+            "English",
+            "Filipino (Tagalog)"
+        ]
+    },
+    "certifications": [
+        "Certified Public Accountant (CPA)",
+        "Certified Payroll Professional (CPP\u00ae)",
+        "Xero Advisor Certified",
+        "Xero Payroll Certified",
+        "Quickbooks Certified"
+    ]
+}

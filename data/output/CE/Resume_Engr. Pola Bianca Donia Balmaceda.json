@@ -1,0 +1,175 @@
+{
+    "contact_information": {
+        "name": "POLA BIANCA DONIA C. BALMACEDA, RCE",
+        "address": "Sorosoro Ilaya, Batangas City, Batangas",
+        "phone": "(+63) 919 621 7034",
+        "email": "pcuevasbalmaceda@gmail.com",
+        "linkedin": "https://www.linkedin.com/in/pola-bianca-donia-balmaceda/"
+    },
+    "personal_details": {
+        "date_of_birth": "July 25, 1999",
+        "place_of_birth": "Lipa City, Batangas",
+        "citizenship": "Filipino",
+        "civil_status": "Single"
+    },
+    "professional_summary": null,
+    "work_experience": [
+        {
+            "title": "Engineer II",
+            "company": "Department of Public Works and Highways (DPWH)",
+            "department": "Planning and Design Section",
+            "office": "Batangas 2nd District Engineering Office",
+            "start_date": "January 1, 2024",
+            "end_date": "Present",
+            "responsibilities": []
+        },
+        {
+            "title": "Lecturer I (Part Time)",
+            "company": "Batangas State University TNEU \u2013 Alangilan Campus",
+            "role_detail": "Quantity Surveying Instructor",
+            "department": "Civil Engineering Department",
+            "start_date": "January 22, 2024",
+            "end_date": "May 26, 2024",
+            "responsibilities": [
+                "Instructed Quantity Surveying courses."
+            ]
+        },
+        {
+            "title": "Lecturer I (Part Time)",
+            "company": "Batangas State University TNEU \u2013 Alangilan Campus",
+            "role_detail": "Engineering Data Analysis Instructor",
+            "department": "Civil Engineering Department",
+            "start_date": "August 14, 2023",
+            "end_date": "December 17, 2023",
+            "responsibilities": [
+                "Instructed Engineering Data Analysis courses."
+            ]
+        },
+        {
+            "title": "Engineer I",
+            "company": "Department of Public Works and Highways (DPWH)",
+            "office": "Batangas 2nd District Engineering Office",
+            "start_date": "May 16, 2023",
+            "end_date": "December 31, 2023",
+            "responsibilities": []
+        },
+        {
+            "title": "Lecturer I (Part Time)",
+            "company": "Batangas State University TNEU \u2013 Alangilan Campus",
+            "role_detail": "Quantity Surveying Instructor",
+            "department": "Civil Engineering Department",
+            "start_date": "January 30, 2023",
+            "end_date": "May 28, 2023",
+            "responsibilities": [
+                "Instructed Quantity Surveying courses."
+            ]
+        },
+        {
+            "title": "Office Engineer",
+            "company": "NB Vinta Construction Corporation",
+            "start_date": "January 16, 2023",
+            "end_date": "April 5, 2023",
+            "responsibilities": []
+        }
+    ],
+    "education": [
+        {
+            "level": "TERTIARY",
+            "institution": "Batangas State University TNEU \u2013 Alangilan Campus",
+            "degree": "BS in Civil Engineering",
+            "major": "Construction Engineering and Management",
+            "start_date": "2018",
+            "end_date": "2022",
+            "achievements": [
+                "DOST Scholar (2018-2022)"
+            ]
+        },
+        {
+            "level": "SENIOR HIGH SCHOOL",
+            "institution": "Balete National High School",
+            "program": "Science, Technology, Engineering, and Mathematics",
+            "start_date": "2016",
+            "end_date": "2018",
+            "achievements": [
+                "With High Honors",
+                "Rank 1",
+                "Award for Outstanding Performance in Research",
+                "Award for Outstanding Performance in Arts",
+                "Junior Chamber International Philippines Youth Leadership Excellence Awardee (2018)"
+            ]
+        },
+        {
+            "level": "JUNIOR HIGH SCHOOL",
+            "institution": "Balete National High School",
+            "start_date": "2012",
+            "end_date": "2016",
+            "achievements": [
+                "With Honors",
+                "Rank 4",
+                "Outstanding Editor-in-Chief, THE VISION"
+            ]
+        },
+        {
+            "level": "PRIMARY SCHOOL",
+            "institution": "Balete Elementary School",
+            "start_date": "2006",
+            "end_date": "2012",
+            "achievements": [
+                "2nd Honorable Mention",
+                "Journalist of the Year"
+            ]
+        }
+    ],
+    "skills": {
+        "technical_skills": [
+            "Cost and Estimation",
+            "AutoCAD 2D Modelling",
+            "Microsoft Offices Proficient",
+            "ETABS Proficiency"
+        ],
+        "soft_skills": [
+            "Leadership",
+            "Public Speaking",
+            "Verbal and Written Communication",
+            "Detail-Oriented",
+            "Planning and Organizational Management"
+        ]
+    },
+    "certifications": [
+        {
+            "name": "Registered Civil Engineer",
+            "issuing_body": "Professional Regulation Commission (implied by licensure exam)",
+            "date_issued": "November 2022 (Civil Engineer Licensure Examination)",
+            "license_number": "0188761",
+            "issued_at": "Lucena City"
+        },
+        {
+            "name": "Safety Officer 2",
+            "issuing_body": "Salus Consultancy Services, Salus Training Organization",
+            "date_issued": "December 2021"
+        }
+    ],
+    "trainings_attended": [
+        {
+            "name": "Xstructures-DPWH Training Series 2025, IDEA StatiCa & SeismoBuild: Advanced Connection Design and Seismic Retrofitting Strategies",
+            "organizer": "Xstructures Engineering Consultants",
+            "dates": "March 25 \u2013 26, 2025"
+        },
+        {
+            "name": "Manual Construction Building Estimates: with aid of Microsoft Excel and AutoCAD",
+            "duration": "20 Hours",
+            "organizer": "MST Connect Educational Consultancy",
+            "dates": "July 15 \u2013 19, 2024"
+        },
+        {
+            "name": "Training on Advanced Microsoft (MS) Windows, Word and Excel",
+            "organizer": "Batangas 2nd District Engineering Office",
+            "dates": "March 4 \u2013 8, 2024"
+        },
+        {
+            "name": "40-Hour Construction Occupational Safety and Health Training Course",
+            "organizer": "Salus Consultancy Services",
+            "dates": "November 17, December 4, 11, 19, 2021"
+        }
+    ]
+}

@@ -1,0 +1,166 @@
+{
+    "personal_information": {
+        "name": "CARL JOSHUA GARCIA",
+        "current_title": "Civil Engineering Faculty",
+        "contact": {
+            "email": "gcarljoshua01@gmail.com",
+            "phone": "(+63) 928-824-9830",
+            "linkedin": "https://www.linkedin.com/in/carl-joshua-garcia-3264608a/"
+        }
+    },
+    "professional_summary": "Carl Joshua is a Registered Civil Engineer and Registered Master Plumber with experience in project management and civil engineering consultancy. Adept at project control, monitoring, and team collaboration, passionate about contributing to sustainable engineering solutions, he seeks to provide skills and inspiration through education, technical guidance, and real-world industry insights.",
+    "skills": {
+        "technical_skills": {
+            "transport_planning_tools": [
+                "Basic QGIS Mapping",
+                "Basic PTV Vissim",
+                "LocalSim"
+            ],
+            "civil_engineering_and_design": [
+                "Intermediate AutoCAD",
+                "Intermediate Bluebeam Revu",
+                "Basic MIDAS Gen and Civil",
+                "Basic STAAD",
+                "SketchUp"
+            ],
+            "general_software_tools": [
+                "Intermediate Microsoft Suite",
+                "Intermediate Google Workspace",
+                "MS Excel"
+            ],
+            "project_management": [
+                "Basic Microsoft Project",
+                "Primavera P6"
+            ]
+        },
+        "soft_skills": [
+            "Project Control",
+            "Monitoring",
+            "Team Collaboration",
+            "Communication",
+            "Technical Guidance",
+            "Quality Control",
+            "Delegation",
+            "Document Control",
+            "Data Analysis",
+            "Problem Solving",
+            "Instruction/Education"
+        ]
+    },
+    "work_experience": [
+        {
+            "title": "Assistant Project Engineer",
+            "company": "Edland Nell Corporation",
+            "location": "City of Santa Rosa, Laguna",
+            "dates": "May 2024 \u2013 Present",
+            "responsibilities": [
+                "Facilitated Weekly Construction Meetings (WCMs) and monitored project status based on the latest updates of a six-storey warehouse building.",
+                "Generated bid analyses on Owner Supplier Materials (OSMs) and presented the findings in a structured, categorical, and hierarchical format for the client.",
+                "Evaluated Statements of Works Accomplished (SWAs) using MS Project and MS Excel to ensure accuracy and compliance with project requirements, resulting in timely and successful client approvals.",
+                "Provided supervision and quality control monitoring of piling works of a 7,446.25 square-meter six-storey warehouse building using Bluebeam Revu and MS Office tools, ensuring its compliance with specifications provided by the designers.",
+                "Effectively delegated demolition works for a 286-square-meter residential condominium unit in preparation for the construction phase.",
+                "Monitored and implemented document control and project management support for two (2) residential projects using Bluebeam Revu and MS Office.",
+                "Supported plantwide compressed airline as-built plan generation using AutoCAD and SketchUp for a confectionery manufacturing company.",
+                "Audited internal estimates using AutoCAD and MS Excel in plumbing and structural scope for two commercial buildings and a hospital project, ensuring closed ceiling comparison of bidding proposals of the contractors."
+            ]
+        },
+        {
+            "title": "Project and Facility Management Intern",
+            "company": "Batangas State University \u2013 The National Engineering University \u2013 Malvar Campus, Project and Facility Management Office",
+            "location": "Malvar, Batangas",
+            "dates": "August 2022 \u2013 November 2022",
+            "responsibilities": [
+                "Provided document control support for a campus roadway, a five-storey institutional building, and library building projects, ensuring proper tracking of projects in progress.",
+                "Facilitated inspection, preventive maintenance, and corrective action of existing facilities on a campus-wide scale under compliance in quality assurance and standards."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "institution": "Batangas State University \u2013 The National Engineering University",
+            "degree": "Bachelor of Science in Civil Engineering, Major in Transportation Engineering",
+            "location": "Alangilan, Batangas City",
+            "graduation_date": "September 2023",
+            "relevant_coursework": "Traffic Engineering and Transportation Systems",
+            "theses": [
+                {
+                    "title": "Assessment of Traffic Conditions and Public Transportation Supply in Lipa City",
+                    "description": "Conducted a public consultation with the local government unit of Lipa City and stakeholders to craft a transport planning initiative. Provided a traffic impact assessment using the Local Public Transport Route Planning Manual of the Department of Transportation. Managed vehicle traffic data from fifteen intersections, generating data for Traffic Impact Assessment (TIA), specifically assessing Level of Service (LOS) and Modal Share of fifteen highly utilized road sections using Microsoft Excel. Assessed traffic conditions and public transportation supply in Lipa City, creating actionable transport planning recommendations based on thorough data analysis."
+                },
+                {
+                    "title": "The Corridor Project: Proposed Design and Development of Mobility Solutions in Lipa City",
+                    "description": "Performed scheduling and manpower loading computation for proposed active and mass transport projects generated from the TIA using Microsoft Office Tools to ensure efficient execution."
+                }
+            ]
+        }
+    ],
+    "certifications_and_licenses": [
+        {
+            "name": "Registered Master Plumber",
+            "issuing_body": "Professional Regulation Commission",
+            "date": "April 2025"
+        },
+        {
+            "name": "Registered Civil Engineer",
+            "issuing_body": "Professional Regulation Commission",
+            "date": "June 2024"
+        },
+        {
+            "name": "Safety Officer II",
+            "issuing_body": "A. Lopez Health, Safety, & Environment Training and Consultancy",
+            "date": "December 2022"
+        }
+    ],
+    "seminars_attended": [
+        {
+            "title": "Construction Project Management: Computer-Aided Construction Project Planning, Scheduling, Resource, and Cost Management, and Control [Online]",
+            "organizer": "XStructures Engineering Consultants",
+            "date": "February 2025",
+            "learning_outcomes": [
+                "Gained basic proficiency in project scheduling using MS Project and Primavera P6 for project scheduling and cost control."
+            ]
+        },
+        {
+            "title": "Traffic Safety and Accident Investigation [Online]",
+            "organizer": "Master of Science in Civil Engineering and Professional Science Master\u2019s in Railway Engineering & Management | Polytechnic University of the Philippines",
+            "date": "January 2025",
+            "learning_outcomes": [
+                "Gained intermediate knowledge of Road Safety Audits (RSA) to provide engineering interventions for in-situ conditions."
+            ]
+        },
+        {
+            "title": "Optimizing Transportation: Safety, Maintenance, and Innovative Solutions [Online]",
+            "organizer": "Master of Science in Civil Engineering and Professional Science Master\u2019s in Railway Engineering & Management | Polytechnic University of the Philippines",
+            "date": "December 2024",
+            "learning_outcomes": [
+                "Gained basic knowledge in microlevel traffic simulation software using LocalSim and PTV Vissim for traffic forecast and traffic management.",
+                "Acquired general knowledge of the interface of different transportation modes (e.g., road, maritime, aviation, railway), the transportation system, and its challenges and opportunities."
+            ]
+        },
+        {
+            "title": "Safe Roads, Bright Futures: How Child Road Traffic Injury Prevention (CRTIP), iRAP, Tactical Urbanism Are Protecting Children [Online]",
+            "organizer": "University of the Philippines National Center for Transportation Studies",
+            "date": "November 2024",
+            "learning_outcomes": [
+                "Gained basic knowledge of assessing Child Road Traffic Injury Prevention (CRTIP) using Star Rating for Schools (SR4S) and the effects of capacity building for proper engineering intervention.",
+                "Earned insights of using Tactical Urbanism as an effective transportation planning offering a transformative and inclusive planning and low-cost implementation."
+            ]
+        },
+        {
+            "title": "2nd Philippine Railway Conference",
+            "organizer": "Philippine Railway Institute | Department of Transportation",
+            "date": "November 2024",
+            "learning_outcomes": [
+                "Gained various insights on the holistic areas of railway transportation, discussing safety, accessibility and inclusivity challenges, infrastructure solutions, and intelligent transport system designs."
+            ]
+        },
+        {
+            "title": "Practical Modeling and Design of Steel Warehouse Using Midas Gen",
+            "organizer": "MIDAS IT Philippines Incorporated",
+            "date": "October 2024",
+            "learning_outcomes": [
+                "Gained basic proficiency in structural modelling using MIDAS Gen and MIDAS Design+ using the National Structural Code of the Philippines 2015."
+            ]
+        }
+    ]
+}

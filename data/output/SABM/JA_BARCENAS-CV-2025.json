@@ -1,0 +1,68 @@
+{
+    "contact_information": {
+        "name": "July Aze V. Barcenas",
+        "address": "198 Fernandez St. Victoria, Laguna 4011",
+        "phone": "+63.956.814.5042",
+        "email": "julyaze12@gmail.com"
+    },
+    "professional_summary": null,
+    "work_experience": [
+        {
+            "company": "Lyceum of the Philippines University- Laguna, Calamba City",
+            "title": "Asst Professor, CITHM",
+            "dates": "July 2015 - Present",
+            "responsibilities": [
+                "Teaching TM core courses: Heritage Tourism, Sustainable Tourism, Airline Business, Tour Operations and Management, Philippine Culture and Tourism Geography, Global Culture and Tourism Geography, Micro Perspective in Tourism and Hospitality, Introduction to Meetings, Incentives, Convention and Events Management, Risk Management and other H&T courses.",
+                "Program Chair of International Travel and Tourism Management (2017-2018)"
+            ]
+        }
+    ],
+    "education": [
+        {
+            "institution": "LPU-Batangas",
+            "degree": "Ph.D. in International Hospitality and Tourism Management (PhD-IHTM)",
+            "dates": "2023"
+        },
+        {
+            "institution": "LPU-Batangas",
+            "degree": "Master of International Hospitality Management (MIHM)",
+            "dates": "2020"
+        },
+        {
+            "institution": "LPU-Laguna",
+            "degree": "BS International Travel and Tourism Management",
+            "dates": "2015"
+        }
+    ],
+    "skills": {
+        "technical_skills": [
+            "Basic Amadeus GDS on Hotels, Resorts, Airlines and Travel Agencies"
+        ],
+        "soft_skills": [
+            "Basic Flight Attendant Training Course",
+            "Wine Service and Tasting"
+        ]
+    },
+    "certifications": [
+        {
+            "name": "Certified Tourism Professional (CTP)",
+            "organization": "Institute for Tourism and Hospitality Professionals",
+            "year": "2022"
+        },
+        {
+            "name": "Sersafe Certified Food Handler",
+            "organization": "Servsafe",
+            "year": "2023"
+        },
+        {
+            "name": "Certification in Hotel Industry Analytics (CHIA) & Hotel Industry Foundations and Introduction to Analytics (HIFIA)",
+            "organization": "American Hotel and Lodging Educational Institute (AHLEI) and STR SHARE Center",
+            "year": "2017"
+        },
+        {
+            "name": "Certified Guest Service Professional (CGSP) - Tourism and Making Connections",
+            "organization": "American Hotel and Lodging Educational Institute (AHLEI)",
+            "year": "2018"
+        }
+    ]
+}

@@ -1,0 +1,48 @@
+# Environment variables (NEVER commit API keys!)
+.env
+*.pdf
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+.yoyo/
+.claude/
+
+# Pip artifacts
+=*
+
+# Large data files (uncomment if you don't want to track)
+# data/input/
+# data/output/

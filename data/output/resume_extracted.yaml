@@ -1,0 +1,148 @@
+resume:
+  personal_information:
+    name: Checking al
+    email: maravanessaO1O6@gmail.com
+    phone: 0950-020-0516
+    location: Lipa City
+  professional_summary: null
+  skills:
+    technical:
+    - Committed
+    - to
+    - delivering
+    - quality
+    - Documentation and record ke
+    - Technical Savvy / Computer
+    - Maintain organized financial records an
+    - 'audits and reviews:'
+    - Capable to adopt in a
+    - Collaborate with clients to provi
+    - chalenging environment
+    - support on various accounting mat
+    - Ability to follow instructions
+    soft_skills: []
+  work_experience:
+  - organization: Fiesta World Mall Corp.
+    role: null
+    period: August 2024
+  - organization: 'Acc
+
+      Department'
+    role: null
+    period: null
+  - organization: 'Calculate HDMF rental & Expens
+
+      Checking'
+    role: null
+    period: null
+  - organization: 'Supervises Accounting & Finan
+
+      Accounting Management
+
+      Perform'
+    role: null
+    period: null
+  - organization: Batangas State University
+    role: null
+    period: '2013'
+  - organization: Profit & Loss
+    role: null
+    period: July 2024
+  - organization: Batangas State University
+    role: null
+    period: monthly
+  - organization: 'Technical Savvy / Computer
+
+      Working'
+    role: null
+    period: Year 2021
+  - organization: BIR Tax
+    role: null
+    period: null
+  - organization: 'Organizational Skills
+
+      Maintain'
+    role: null
+    period: null
+  - organization: CERTIFICATIONS
+    role: null
+    period: October 05,2024
+  education: []
+  certifications: []
+  metadata:
+    extraction_method: OCR + spaCy NER
+    confidence: medium
+    requires_llm_refinement: true
+  raw_entities:
+  - text: Fiesta World Mall Corp.
+    label: ORG
+  - text: August 2024
+    label: DATE
+  - text: Checking al
+    label: PERSON
+  - text: Lipa City
+    label: GPE
+  - text: Batangas
+    label: GPE
+  - text: Philippines
+    label: GPE
+  - text: 0950-020-0516
+    label: DATE
+  - text: 'Acc
+
+      Department'
+    label: ORG
+  - text: 'Calculate HDMF rental & Expens
+
+      Checking'
+    label: ORG
+  - text: 'Supervises Accounting & Finan
+
+      Accounting Management
+
+      Perform'
+    label: ORG
+  - text: Batangas State University
+    label: ORG
+  - text: '2013'
+    label: DATE
+  - text: '2017'
+    label: DATE
+  - text: 'Generate Financial Statements R
+
+      Balance Sheet'
+    label: WORK_OF_ART
+  - text: Profit & Loss
+    label: ORG
+  - text: July 2024
+    label: DATE
+  - text: Batangas State University
+    label: ORG
+  - text: monthly
+    label: DATE
+  - text: July 2017
+    label: DATE
+  - text: Relevant Coursework
+    label: PERSON
+  - text: daily
+    label: DATE
+  - text: 'Technical Savvy / Computer
+
+      Working'
+    label: ORG
+  - text: QB
+    label: GPE
+  - text: Year 2021
+    label: DATE
+  - text: Detail
+    label: PERSON
+  - text: BIR Tax
+    label: ORG
+  - text: 'Organizational Skills
+
+      Maintain'
+    label: ORG
+  - text: CERTIFICATIONS
+    label: ORG
+  - text: October 05,2024
+    label: DATE

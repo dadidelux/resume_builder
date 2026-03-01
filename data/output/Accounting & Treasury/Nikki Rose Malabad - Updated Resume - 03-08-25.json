@@ -1,0 +1,80 @@
+{
+    "personal_information": {
+        "name": "NIKKI ROSE MALABAD",
+        "title": "Head of Finance",
+        "contact": {
+            "phone": "0976-209-3721",
+            "email": "nikkirosemalabad@gmail.com"
+        }
+    },
+    "professional_summary": "Finance Manager with 16 years of experience in financial analysis, budgeting, forecasting, and reporting. Proven expertise in optimizing cash flow, managing risk, and driving profitability. Strong leadership skills with a focus on team development and strategic financial decision-making. Committed to leveraging financial insights to support business growth and ensure regulatory compliance.",
+    "work_experience": [
+        {
+            "title": "Finance Director",
+            "company": "888 FASTEASY INC.",
+            "dates": "2024 - 2025",
+            "responsibilities": [
+                "Results-driven Finance Director with extensive experience in financial planning, budgeting, and strategic decision-making.",
+                "Proven track record of optimizing financial performance, streamlining processes, and leading cross-functional teams to achieve organizational goals.",
+                "Skilled in financial analysis, risk management, and driving profitability while ensuring compliance with regulatory standards.",
+                "Adept at fostering strong stakeholder relationships and delivering data-driven insights to support business growth and sustainability."
+            ]
+        },
+        {
+            "title": "Finance Manager",
+            "company": "Ph Global Jet Express Inc. (J&T Express)",
+            "dates": "2018 - 2024",
+            "responsibilities": [
+                "Experienced Finance Manager skilled in financial planning, budgeting, and analysis.",
+                "Proven ability to optimize processes, improve profitability, and ensure compliance.",
+                "Strong leadership in driving team performance and supporting strategic business decisions."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "institution": "University of Batangas",
+            "degree": "Bachelor of Science in Commerce Major in Accounting Management",
+            "dates": "2002 - 2006",
+            "description": "Earned a Bachelor of Science in Commerce with a major in Accounting Management, equipping me with a strong foundation in financial analysis, auditing, taxation, and business management. Developed expertise in preparing financial statements, budgeting, and strategic decision-making, along with proficiency in accounting software and tools. This academic achievement has prepared me to contribute effectively to organizational financial goals and pursue a successful career in accounting and finance."
+        }
+    ],
+    "skills": {
+        "technical_skills": [
+            "Financial planning",
+            "Budgeting",
+            "Strategic planning",
+            "Auditing",
+            "Cash flow management"
+        ],
+        "soft_skills": [
+            "Leadership",
+            "Problem-solving",
+            "Decision-making"
+        ]
+    },
+    "certifications": [],
+    "references": [
+        {
+            "name": "Aldwin Fajardo",
+            "title": "HR Manager",
+            "company": "Ph Global Jet express Inc.",
+            "location": "Trapiche Tanauan Batangas",
+            "phone": "0929-813-8659"
+        },
+        {
+            "name": "Manilyn Bautista",
+            "title": "Finance Manager",
+            "company": "Ph Global Jet express Inc. (Head Office)",
+            "location": "BGC, Taguig",
+            "phone": "0917-636-3932 / 0919-068-5375"
+        },
+        {
+            "name": "Cris Ciasico",
+            "title": "HR Supervisor",
+            "company": "888 FastEasy Inc.",
+            "location": "Bacoor, Cavite",
+            "phone": "0906-530-8106"
+        }
+    ]
+}

@@ -1,0 +1,131 @@
+{
+    "personal_information": {
+        "name": "KAMIL ANGELA T. BELEN",
+        "title": "Registered Medical Technologist",
+        "address": "Marawoy, Lipa City, Batangas",
+        "email": "belenkamil17@gmail.com",
+        "phone": "+639752919606"
+    },
+    "professional_summary": "Highly motivated and Registered Medical Technologist with 6 years of experience as a generalist. Hallmark skills include maintaining accurate results, lab cleanliness and safety procedures, mitigating risk, and communicating test result efficiently.",
+    "work_experience": [
+        {
+            "company": "METRO LIPA MEDICAL CENTER",
+            "title": "Generalist/Junior Medical Technologist",
+            "start_date": "May 2023",
+            "end_date": "Present",
+            "responsibilities": [
+                "Performed evaluations of patient specimens through detailed analysis utilizing a complex diagnostic instrument, resulting in accurate diagnosis results.",
+                "Executed and analyzed tests in areas including Chemistry, Hematology, Urinalysis, Immunology, Serology and Bacteriology to aid physicians in diagnosing and treating diseases."
+            ]
+        },
+        {
+            "company": "PASIG CITY CHILDREN'S HOSPITAL",
+            "title": "Generalist/Junior Medical Technologist",
+            "start_date": "October 2021",
+            "end_date": "May 2023",
+            "responsibilities": [
+                "Prepared reagent and completed various laboratory procedures such as but not limited to blood typing, complete cross matching, and antibody screening.",
+                "Performed calibrations, and quality control of reagents and kits in areas such as Chemistry, Immunology/Serology, Hematology and Coagulation."
+            ]
+        },
+        {
+            "company": "BIO-SAVE DIAGNOSTIC CENTER",
+            "title": "Junior Medical Technologist",
+            "start_date": "March 2021",
+            "end_date": "October 2021",
+            "responsibilities": []
+        },
+        {
+            "company": "ACCUDETEK HEALTH DIAGNOSTICS",
+            "title": "Senior Medical Technologist",
+            "start_date": "February 2020",
+            "end_date": "March 2021",
+            "responsibilities": []
+        },
+        {
+            "company": "UNIMED DIAGNOSTIC CENTER",
+            "title": "Junior Medical Technologist",
+            "start_date": "January 2019",
+            "end_date": "February 2020",
+            "responsibilities": []
+        }
+    ],
+    "education": [
+        {
+            "institution": "Cagayan State University- Andrews Campus",
+            "degree": "Bachelor in Medical Laboratory Science",
+            "start_date": "2014",
+            "end_date": "2019",
+            "type": "Tertiary"
+        },
+        {
+            "institution": "Cagayan National High School",
+            "degree": "Secondary Education",
+            "start_date": "2010",
+            "end_date": "2014",
+            "type": "Secondary"
+        }
+    ],
+    "skills": {
+        "technical_skills": [
+            "Maintaining accurate lab results",
+            "Lab cleanliness and safety procedures",
+            "Mitigating risk (laboratory)",
+            "Blood typing",
+            "Complete cross matching",
+            "Antibody screening",
+            "Calibrations and quality control (Chemistry, Immunology/Serology, Hematology, Coagulation)",
+            "Patient specimen evaluation (complex diagnostic instruments)",
+            "Test analysis (Chemistry, Hematology, Urinalysis, Immunology, Serology, Bacteriology)"
+        ],
+        "soft_skills": [
+            "Excellent organizational skills",
+            "Ability to work independently",
+            "Interpersonal skills",
+            "Work well under pressure and time constraints",
+            "Patience",
+            "Excellent communication",
+            "Listening skills",
+            "Persuasion skills",
+            "Detail-oriented",
+            "Ability to handle multiple tasks simultaneously"
+        ]
+    },
+    "certifications": [
+        {
+            "name": "BLOOD DONOR RECRUITMENT, RETENTION AND RECALL",
+            "issuer": "PBCC",
+            "date": null
+        },
+        {
+            "name": "PAMET @60: INSPIRING MINDS, EMPOWERING AND SUCCESS AND EMBRACING A TRANSPARENT FUTURE",
+            "issuer": "PAMET ANNUAL CONVENTION",
+            "date": null
+        },
+        {
+            "name": "BEYOND THE BASICS: EXPLORING CURRENT TRENDS IN HEMATOLOGY, PARASITOLOGY, POINT OF CARE TESTING AND CYBERSECURITY",
+            "issuer": "PAMET WEBINAR",
+            "date": "March 15, 2024"
+        },
+        {
+            "name": "STANDARD FIRST AID AND BASIC LIFE SUPPORT CPR/ AUTOMATED EXTERNAL DEFIBRILLATOR TRAINING",
+            "issuer": "NORTH CENTRAL GYMNASIUM, TUGUEGARAO CITY, CAGAYAN",
+            "date": "August 26, September 2, 9, 23, October 7, 14, 21, 28, November 4, 2017"
+        },
+        {
+            "name": "ACTION RESEARCH IN THE CLINICAL LABORATORY: WHAT YOU NEED TO KNOW",
+            "issuer": "PAMET WEBINAR",
+            "date": "April 29, 2023"
+        },
+        {
+            "name": "BLAST AND BLAST EQUIVALENTS: THE IMPORTANCE OF DIGITAL MORPHOLOGY AND SUBSEQUENT INVESTIGATIONS",
+            "issuer": "SYSMEX WEBINAR",
+            "date": "August 3, 2023"
+        },
+        {
+            "name": "MEDICAL TECHNOLOGIST INTERNSHIP PROGRAM",
+            "issuer": "VETERANS MEMORIAL MEDICAL CENTER QUEZON CITY, PHILIPPINES",
+            "date": "January-July 2017"
+        }
+    ]
+}

@@ -1,0 +1,136 @@
+{
+    "contact_information": {
+        "name": "Mariel Zara Maralit",
+        "phone": "+639928830698",
+        "email": "marielzmaralit06@gmail.com",
+        "location": "Lipa City, Batangas"
+    },
+    "professional_summary": "A civil engineer by profession with an entrepreneurial mindset and a passion for mentoring young minds towards mastery and appreciation of Mathematics and Sciences to create a strong engineering career foundation.",
+    "work_experience": [
+        {
+            "company": "Batangas State University \u2013 The National Engineering University",
+            "title": "Lecturer I",
+            "dates": "AY 2023-2025",
+            "responsibilities": [
+                "Teaching and instructing Civil Engineering professional courses specifically, Geotechnical Engineering and Reinforced Concrete Design"
+            ]
+        },
+        {
+            "company": "Joseph Marello Institute",
+            "title": "Senior High School Instructor (Calculus 1 & 2 & Chemistry 1 & 2)",
+            "dates": "SY 2021 \u2013 2022",
+            "responsibilities": [
+                "Teaching students online based on curriculum guidelines within the subject areas",
+                "Assigning homework, grading tests, documenting progress, and evaluating students"
+            ]
+        },
+        {
+            "company": "Holy Family Montessori",
+            "title": "Part Time Instructor (Physics 1 & Physics 2)",
+            "dates": "SY 2018 \u2013 2019",
+            "responsibilities": [
+                "Presenting lessons in a comprehensive manner and use visual/audio means to facilitate learning for Grade 12 STEM students"
+            ]
+        },
+        {
+            "company": "Camella Communities Batangas, Inc.",
+            "title": "Production Engineer",
+            "dates": "March 2011 \u2013 April 2012",
+            "responsibilities": [
+                "Overseeing house construction engineering processes while ensuring that the project is completed on time and within budget",
+                "Preparing work schedules and liaising between contractors, subcontractors, vendors and suppliers",
+                "Tracking all materials, equipment, and labor, and report production figures"
+            ]
+        },
+        {
+            "company": "DCCD Engineering Corporation",
+            "title": "Engineer I (Environmental Engineering Division)",
+            "dates": "January 2010 \u2013 February 2011",
+            "responsibilities": [
+                "Preparing detailed engineering designs of a subdivision\u2019s water and drainage supplies",
+                "Designing structures for water resource control"
+            ]
+        },
+        {
+            "company": "STAR Infrastructure and Development Corporation",
+            "title": "Civil Engineering Assistant",
+            "dates": "October 13, 2008 \u2013 November 14, 2008",
+            "responsibilities": []
+        },
+        {
+            "company": "DCCD Engineering Corporation",
+            "title": "Engineering Trainee",
+            "dates": "July 1, 2008 \u2013 October 10, 2008",
+            "responsibilities": []
+        },
+        {
+            "company": "DUNSAMEN Bakes & Brews",
+            "title": "Co-Owner and Manager",
+            "dates": "February 2023 \u2013 Present",
+            "responsibilities": []
+        },
+        {
+            "company": "TCY Art Prints",
+            "title": "Co-Proprietor and Manager",
+            "dates": "October 2012 \u2013 Present",
+            "responsibilities": []
+        }
+    ],
+    "education": [
+        {
+            "institution": "Batangas State University \u2013 The National Engineering University",
+            "degree": "Master of Engineering in Civil Engineering",
+            "dates": "August 2023 \u2013 Present (12 units earned)"
+        },
+        {
+            "institution": "Batangas State University",
+            "degree": "Bachelor of Science in Civil Engineering Graduate",
+            "dates": "2004 \u2013 2009"
+        },
+        {
+            "institution": "The Mabini Academy Lipa",
+            "degree": "High School Diploma",
+            "dates": "2000 \u2013 2004"
+        }
+    ],
+    "skills": {
+        "technical_skills": [
+            "Geotechnical Engineering",
+            "Reinforced Concrete Design",
+            "Calculus (1 & 2)",
+            "Chemistry (1 & 2)",
+            "Physics (1 & 2)",
+            "House Construction Engineering Processes",
+            "Project Management (Construction)",
+            "Work Schedule Preparation",
+            "Material, Equipment, and Labor Tracking",
+            "Engineering Design (Water & Drainage Supplies)",
+            "Water Resource Control Structure Design",
+            "Online Teaching Platforms"
+        ],
+        "soft_skills": [
+            "Mentoring",
+            "Instruction",
+            "Teaching",
+            "Entrepreneurial Mindset",
+            "Communication (Liaising)",
+            "Time Management",
+            "Budget Management",
+            "Problem-Solving",
+            "Student Evaluation",
+            "Curriculum Adherence",
+            "Visual/Audio Teaching Aids",
+            "Leadership (Co-Owner/Manager)"
+        ]
+    },
+    "certifications": [
+        {
+            "name": "Licensed Civil Engineer",
+            "date": "November 2009 Passer"
+        },
+        {
+            "name": "Civil Engineering Licensure Examination Passer",
+            "date": "November 2009"
+        }
+    ]
+}

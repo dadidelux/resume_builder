@@ -1,0 +1,97 @@
+{
+    "personal_information": {
+        "name": "MARA VANESSAPEJI",
+        "contact_information": {
+            "phone": "0950-020-0516",
+            "email": "maravanessa0106@gmail.com",
+            "address": "Lipa City, Batangas, Philippines"
+        }
+    },
+    "professional_summary": "Hardworking and motivated professional seeking an opportunity to contribute my skills and dedication to a dynamic organization. Committed to delivering quality work, adapting to new challenges, and contributing to team success. Eager to learn, grow, and make a positive impact in any work environment.",
+    "work_experience": [
+        {
+            "company": "Fiesta World Mall Corp.",
+            "title": "Accounting Supervisor",
+            "dates": "August 2024 - Present",
+            "responsibilities": [
+                "Checking of all vouchers of Accounting & Tax Department.",
+                "Checking all for deposits within the day.",
+                "Checking QB entries, journal entries, sales and expenses.",
+                "Checking cheques disbursement report.",
+                "Preparation and submission of all bank documents.",
+                "Preparation of all importation documents.",
+                "Encoding of all vouchers in Cash flow monitoring.",
+                "Approve overtime of employees in Accounting & Finance Department.",
+                "Calculate HDMF rental & Expenses.",
+                "Checking of all billings.",
+                "Supervises Accounting & Finance Department.",
+                "Perform other duties assigned by CFO, Officers, President & Owners.",
+                "Preparing other reports requested by Heads & Officer.",
+                "Generate Financial Statements Reports from Quickbooks (Balance Sheet, Profit & Loss, and Cash Flow).",
+                "Processing of payables cheques and vouchers.",
+                "Preparation of cash disbursement, journal voucher and trial balance monthly.",
+                "Verifying and reconciling bank statements with company records.",
+                "Checking and input daily sales in Quickbooks.",
+                "Documentation and record keeping.",
+                "Working with HR for payroll and employee benefits.",
+                "Collaborating with procurement and operations for expense tracking.",
+                "Updating of financial transactions in Quickbooks.",
+                "Assisting in audits and financial reviews.",
+                "Ensuring compliance with accounting principles and company policies."
+            ]
+        },
+        {
+            "company": "Fiesta World Mall Corp.",
+            "title": "Accounting Staff",
+            "dates": "June 2022 - July 2024",
+            "responsibilities": []
+        },
+        {
+            "company": "R.B Alvarez Accounting Firm",
+            "title": "Accounting Staff",
+            "dates": "2021",
+            "responsibilities": [
+                "BIR Tax Filing.",
+                "Encoding and Auditing of sales.",
+                "Maintain organized financial records and documentation for audits and reviews.",
+                "Collaborate with clients to provide financial advice and support on various accounting matters."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "institution": "Batangas State University - Lipa Campus",
+            "degree": "Bachelor of Science in Accounting Management",
+            "dates": "2013 - 2017"
+        },
+        {
+            "institution": "Batangas State University - Lipa Campus",
+            "degree": "Diploma in Bachelor of Science in Accounting Management (Relevant Coursework in Accounting and Finance)",
+            "dates": "July 2017"
+        }
+    ],
+    "skills": {
+        "technical_skills": [
+            "Technical Savvy / Computer Literate",
+            "Knowledgeable in QuickBooks",
+            "Excel Proficient"
+        ],
+        "soft_skills": [
+            "Detail Oriented",
+            "Time Management",
+            "Organizational Skills",
+            "Strong Interpersonal Skills",
+            "Capable to adapt in a challenging environment",
+            "Ability to follow instructions"
+        ],
+        "other_skills": [
+            "Relevant Experience in Accounting"
+        ]
+    },
+    "certifications": [
+        {
+            "name": "QUICKBOOKS ONLINE ACCOUNTANT CERTIFICATION",
+            "date": "October 05, 2024"
+        }
+    ]
+}

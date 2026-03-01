@@ -1,0 +1,73 @@
+{
+    "contact_information": {
+        "name": "Katrina Louise A. Ancheta, RMT",
+        "mobile": "+63 995 488 1565",
+        "email": "katrinalouiseancheta@gmail.com",
+        "address": "Lipa City, Batangas"
+    },
+    "professional_summary": "Dedicated and detail-oriented Registered Medical Technologist with a proven track record in managing clinical laboratories, ensuring accurate diagnostic results, and maintaining stringent quality control standards. Demonstrates exceptional organizational skills in handling patient records, managing laboratory workflows, and optimizing equipment usage to deliver efficient and precise outcomes. Skilled in patient management, fostering a compassionate and professional approach while adhering to ethical practices. Proficient in operating and maintaining advanced laboratory equipment, ensuring seamless operations to support diagnostic excellence.",
+    "work_experience": [
+        {
+            "company": "Medicore Medical Health Services",
+            "title": "Registered Medical Technologist",
+            "start_date": "January 2025",
+            "end_date": "June 2025",
+            "responsibilities": [
+                "Specimen processing, analysis, and result reporting of primary laboratory tests",
+                "Routine calibration and control of equipments",
+                "Managing laboratory supplies and reagents to ensure efficient operations"
+            ]
+        },
+        {
+            "company": "San Antonio Medical Center of Lipa, Inc.",
+            "title": "Registered Medical Technologist",
+            "start_date": "June 2023",
+            "end_date": "May 2024",
+            "responsibilities": [
+                "Advanced specimen processing, analysis, and result reporting of blood, tissue, and other bodily fluids.",
+                "Utilizing of complex laboratory instruments, including proper maintenance and calibration",
+                "Comprehensive care for both inpatients and outpatients",
+                "Maintaining adequate laboratory supplies"
+            ]
+        },
+        {
+            "company": "Hi \u2013 Precision Diagnostics Plus - Lipa",
+            "title": "Customer Care Phlebotomist",
+            "start_date": "November 2021",
+            "end_date": "April 2022",
+            "responsibilities": [
+                "Collect blood samples from patients using venipuncture and capillary puncture methods",
+                "Properly handle, label, and transport blood samples for laboratory testing",
+                "Knowledge of standard precautions and hazardous chemical handling",
+                "Ensuring laboratory supply availability"
+            ]
+        }
+    ],
+    "education": [
+        {
+            "institution": "Far Eastern University",
+            "degree": "Bachelor of Science in Medical Technology",
+            "start_year": "2015",
+            "end_year": "2021"
+        }
+    ],
+    "skills": [
+        "Laboratory Procedures",
+        "Interpersonal Communication",
+        "Specimen Collection",
+        "Analytical and Critical Thinking",
+        "Team player and Adaptable",
+        "Multitasking Abilities"
+    ],
+    "certifications": [
+        {
+            "name": "Registered Medical Technologist",
+            "date_obtained": "March 2023"
+        }
+    ],
+    "trainings_and_seminars": [
+        "Blood Donor Recruitment, Retention and Care",
+        "Safe and Sound 1: Basic Course on Patient Safety and Quality Improvement (DOH Academy)",
+        "Online Training in Basic Epidemiology (DOH Academy)"
+    ]
+}

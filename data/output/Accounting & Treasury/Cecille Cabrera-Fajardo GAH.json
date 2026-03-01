@@ -1,0 +1,95 @@
+{
+    "personal_information": {
+        "name": "CECILLE FAJARDO",
+        "contact_information": {
+            "phone": [
+                "(0969) 456 4495",
+                "(0976) 579 8669"
+            ],
+            "email": "fajardo.cecillec@yahoo.com",
+            "address": "Rosewood 2, San Lucas, Lipa City, Batangas, 4217"
+        }
+    },
+    "professional_summary": "To be part of a credible company where I can practice my knowledge and experiences and will always have room for continuous growth that will enhance my knowledge through extensive training, exposures and healthy working environment.",
+    "work_experience": [
+        {
+            "title": "Project Accounting Senior Specialist",
+            "company": "AECOM GBS Philippines ROHQ",
+            "start_date": "Feb 2023",
+            "end_date": "Apr 2025",
+            "responsibilities": [
+                "Perform end-to-end project support with mix contract types. Ensure proper revenue recognition.",
+                "Review projects for accurate revenue recognition, provide project analysis on revenue recognition issues and propose resolutions based on findings.",
+                "Prepare documentation required for internal and external audit requirements. Oversee invoices and payables.",
+                "Participate in project reviews with local and onshore stakeholders.",
+                "Prepare various reports and analysis and maintain records according to generally accepted accounting practices."
+            ]
+        },
+        {
+            "title": "Client Financial Management Analyst",
+            "company": "Accenture, Inc.",
+            "start_date": "March 2019",
+            "end_date": "October 2022",
+            "responsibilities": [
+                "Prepare and interpret financial plans and reports, ensuring accuracy and compliance with applicable financial rules and regulations, including internal financial controls, to mitigate risk for the company.",
+                "Review and set up contracts from ANZ and SEA regions. Maintain and monitor various contracts\u2019 financials up until its closure and provide business advisory services\u2014principles compliance, internal controls, budgeting/forecasting, contract profit and loss management."
+            ]
+        },
+        {
+            "title": "Transaction Processing Analyst",
+            "company": "Accenture, Inc.",
+            "start_date": "April 2017",
+            "end_date": "February 2019",
+            "responsibilities": [
+                "Account reconciliation, preparation and analysis.",
+                "Report to onshore counterpart with regards to related accounts.",
+                "Attend weekly call with SME onshore and assist delivery manager."
+            ]
+        },
+        {
+            "title": "Collections Officer",
+            "company": "First Indophil Oil Company, Inc.",
+            "start_date": "July 2015",
+            "end_date": "November 2016",
+            "responsibilities": [
+                "Compile, evaluate and monitor customers information.",
+                "Follow up and collection of overdue/delinquent customers account through phone calls and emails. Handle field collectors.",
+                "Assist in auditing inventory and inventory count.",
+                "Maintain and budget cash flow of the company and ensure enough cash for each month\u2019s operating expenses.",
+                "Reconciliation and cash application of cash collected from customers.",
+                "Create invoices and issue statement of accounts."
+            ]
+        },
+        {
+            "title": "Accounting Assistant",
+            "company": "ASPEX, Inc.",
+            "start_date": "November 2014",
+            "end_date": "May 2015",
+            "responsibilities": [
+                "Assist Manager during monthly reporting and maintaining files through ensuring documents are complete.",
+                "Posting of Journal entries."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "institution": "FAITH Colleges",
+            "degree": "BS Accountancy",
+            "graduation_date": "March 2014"
+        }
+    ],
+    "skills": {
+        "technical_skills": [
+            "SAP",
+            "Oracle"
+        ],
+        "soft_skills": [
+            "Positive work attitude",
+            "Problem solving",
+            "Good Communications",
+            "Team Player",
+            "Attention to details"
+        ]
+    },
+    "certifications": []
+}

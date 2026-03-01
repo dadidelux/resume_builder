@@ -1,0 +1,192 @@
+{
+    "personal_information": {
+        "name": "Nabil M. Marquez, LPT",
+        "address": "Blk.43 Lot 21 Deca Homes Subd. Balele, Tanauan Batangas PH 4232",
+        "phone": {
+            "home": "+63-043-980-2578",
+            "mobile": "+63906-045-7084"
+        },
+        "email": "nabil.marquez05@gmail.com"
+    },
+    "professional_summary": "To seek excellence in the service industry with self-discipline, and adapt new tasks and be trained in handling responsibilities with minimum supervision for professional enrichment and contribution to an institution\u2019s growth and success.",
+    "work_experience": [
+        {
+            "title": "Director \u2013 Religious Services and Campus Ministry",
+            "company": "La Consolacion College Tanauan",
+            "start_date": "2023",
+            "end_date": "present",
+            "responsibilities": [
+                "Develop and implement formative religious programs",
+                "Align religious service programs to the vision and mission of the school",
+                "Plan and coordinate religious activities such as recollections and retreats"
+            ]
+        },
+        {
+            "title": "CLE Subject Area Chair",
+            "company": "La Consolacion College Tanauan",
+            "start_date": "2024",
+            "end_date": "present",
+            "responsibilities": [
+                "Monitor the delivery of the curriculum and lessons in Christian Living Education",
+                "Lead curriculum mapping processes and activities"
+            ]
+        },
+        {
+            "title": "Junior and Senior High School Teacher",
+            "company": "La Consolacion College Tanauan",
+            "start_date": "2016",
+            "end_date": "present",
+            "responsibilities": [
+                "Teach Introduction to Philosophy, Culture, Society and Politics, Personal Development and Christian Living Education subjects"
+            ]
+        },
+        {
+            "title": "College Teacher",
+            "company": "La Consolacion College Tanauan",
+            "start_date": "2016",
+            "end_date": "present",
+            "responsibilities": [
+                "Teach Ethics and Theology courses"
+            ]
+        },
+        {
+            "title": "Resource Speaker",
+            "company": "La Consolacion College Tanauan",
+            "start_date": null,
+            "end_date": null,
+            "responsibilities": [
+                "Provided leadership training and seminars for students and personnel"
+            ]
+        },
+        {
+            "title": "Resource Speaker",
+            "company": "St. Augustine Parish",
+            "start_date": null,
+            "end_date": null,
+            "responsibilities": [
+                "Provided Youth and Adult Catechist Formation"
+            ]
+        },
+        {
+            "title": "Resource Speaker",
+            "company": "St. John Evangelist Parish",
+            "start_date": null,
+            "end_date": null,
+            "responsibilities": [
+                "Provided Youth and Adult Catechist Formation"
+            ]
+        }
+    ],
+    "education": [
+        {
+            "level": "Post-Graduate",
+            "institution": "University of Santo Tomas \u2013 Espa\u00f1a, Manila",
+            "degree": "Master of Arts in Philosophy",
+            "start_date": "2017",
+            "end_date": "on-going"
+        },
+        {
+            "level": "Professional Certificate",
+            "institution": "Philippine Normal University",
+            "degree": "Certificate in Teaching Proficiency",
+            "start_date": null,
+            "end_date": "2016"
+        },
+        {
+            "level": "Tertiary",
+            "institution": "St. Francis de Sales Major Seminary \u2013 Lipa City, Batangas",
+            "degree": "Bachelor of Arts in Philosophy",
+            "start_date": "2011",
+            "end_date": "2015"
+        },
+        {
+            "level": "Secondary",
+            "institution": "Sta. Teresa College \u2013 Bauan, Batangas",
+            "degree": null,
+            "start_date": "2005",
+            "end_date": "2009"
+        },
+        {
+            "level": "Primary",
+            "institution": "Sta. Teresa College \u2013 Bauan, Batangas",
+            "degree": null,
+            "start_date": "2000",
+            "end_date": "2005"
+        }
+    ],
+    "skills": {
+        "technical_skills": [
+            "Curriculum Development",
+            "Lesson Planning",
+            "Educational Program Design",
+            "Instructional Delivery",
+            "Curriculum Mapping",
+            "Program Monitoring",
+            "Research Writing (implied)"
+        ],
+        "soft_skills": [
+            "Self-discipline",
+            "Adaptability",
+            "Leadership",
+            "Program Management",
+            "Coordination",
+            "Communication",
+            "Public Speaking",
+            "Mentoring",
+            "Training and Development"
+        ]
+    },
+    "certifications": [
+        "Licensed Professional Teacher (LPT)",
+        "Certificate in Teaching Proficiency"
+    ],
+    "professional_memberships": [
+        "Philippine Association for Teachers and Educators (PAFTE)",
+        "Philosophical Association of the Philippines (PAP)"
+    ],
+    "seminars_attended": [
+        {
+            "title": "TeacHHH Modular Program for Association of Augustinian Schools Religion Teacher\u2019s Formation",
+            "organizer": "Institute of Formation and Religious Studies",
+            "location": "Mo. Rita Retreat and Seminar House, La Consolacion Convent, San Juan City",
+            "date": "July 29 \u2013 August 2, 2024"
+        },
+        {
+            "title": "CEAP National Advocacy Commission Summit 2024",
+            "organizer": null,
+            "location": "Escaler Hall, Ateneo de Manila University | LCCT Audio \u2013 Visual Room",
+            "date": "July 19, 2024"
+        },
+        {
+            "title": "Environmental Sustainability and Advocacy Program - Environmental Advocacy",
+            "organizer": null,
+            "location": "LCCT Audio \u2013 Visual Room",
+            "date": "July 19, 2024"
+        },
+        {
+            "title": "Personnel Congress 2024 - AI in Transcending Traditional Boundaries in Educational Policies",
+            "organizer": null,
+            "location": "LCCT Audio-Visual Room",
+            "date": "July 19, 2024"
+        },
+        {
+            "title": "Disaster Risk Reduction Management Orientation",
+            "organizer": null,
+            "location": "St. Francis de Sales Major Seminary, Lipa City, Batangas",
+            "date": "April 30, 2023"
+        },
+        {
+            "title": "ASAS RVE Religion and Values Education Teacher\u2019s Workshop",
+            "organizer": "RVE Workshop",
+            "location": "La Consolacion College Bacolod via Hyflex",
+            "date": "January 26-28, 2023"
+        },
+        {
+            "title": "Personnel Congress - \u201cWe Can Write\u201d: Invigorating Teacher Interest and Capacity in Research Writing",
+            "organizer": null,
+            "location": "LCCT Audio-Visual Room",
+            "date": "July 28, 2022"
+        }
+    ],
+    "awards_and_recognitions": []
+}

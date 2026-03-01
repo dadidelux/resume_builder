@@ -1,0 +1,201 @@
+{
+    "contact_information": {
+        "name": "Cherlyn Pago Andres RN, MAN",
+        "address": "#178 Pangao, Ibaan Batangas",
+        "phone": "09959734856",
+        "email": "che_pago01@yahoo.com"
+    },
+    "personal_details": {
+        "age": 37,
+        "birthday": "April 01, 1988",
+        "civil_status": "Married"
+    },
+    "professional_summary": null,
+    "work_experience": [
+        {
+            "title": "Assistant Professor 4",
+            "company": "De La Salle Lipa, College of Nursing",
+            "location": "JP Laurel National Highway, Lipa City Batangas",
+            "start_date": "January 2018",
+            "end_date": "July 14, 2025",
+            "responsibilities": [
+                "Care for Mother and Child (Well clients)",
+                "Care for Mother and Child (Acute and Chronic)",
+                "Care for Older Adult",
+                "Nursing Informatics",
+                "Nursing Research Laboratory",
+                "Fundamentals In Nursing (Skills)",
+                "Disaster Nursing (Skills)"
+            ]
+        },
+        {
+            "title": "Senior Staff Nurse / Cardiovascular Operating Room Nurse / Operating Room Nurse",
+            "company": "Mary Mediatrix Medical Center",
+            "location": "JP Laurel National Highway, Lipa City Batangas",
+            "start_date": "November 2008",
+            "end_date": "September 2017",
+            "responsibilities": [
+                "Provided senior-level nursing care in a medical center setting.",
+                "Specialized in cardiovascular operating room procedures.",
+                "Performed general operating room nursing duties."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "degree": "Doctor of Philosophy in Nursing",
+            "major": "Nursing Administration",
+            "institution": "Our Lady of Fatima University",
+            "location": "Valenzuela, Metro Manila",
+            "start_date": "June 2021",
+            "end_date": "Present"
+        },
+        {
+            "degree": "Masteral of Arts in Nursing",
+            "major": "Nursing Administration",
+            "institution": "Golden Gate Colleges",
+            "location": "P. Prieto Street, Batangas City",
+            "start_date": "June 2013",
+            "end_date": "March 30, 2015"
+        },
+        {
+            "degree": "Bachelor of Science in Nursing",
+            "institution": "De La Salle Lipa",
+            "location": "JP. Laurel National Highway, Lipa City 4217, Batangas",
+            "end_date": "April 2008"
+        },
+        {
+            "degree": "Secondary Education",
+            "institution": "The Mabini Academy",
+            "location": "Balintawak, Lipa City",
+            "end_date": "April 2004"
+        },
+        {
+            "degree": "Elementary Education",
+            "institution": "Don Leon Dolor Memorial School",
+            "end_date": "April 2000"
+        }
+    ],
+    "skills": {
+        "technical_skills": [
+            "Mother and Child Care (Well, Acute, Chronic)",
+            "Older Adult Care",
+            "Nursing Informatics",
+            "Nursing Research (Methodology, Laboratory, Data Analysis)",
+            "Fundamentals in Nursing",
+            "Disaster Nursing",
+            "Cardiovascular Operating Room Nursing",
+            "Operating Room Nursing",
+            "Health Risk Appraisal",
+            "Animal Bite Management / Rabies Research",
+            "First Aid",
+            "AI in Education (Basic Understanding)"
+        ],
+        "soft_skills": [
+            "Teaching / Lecturing",
+            "Academic Advising / Mentorship",
+            "Leadership (in advisory roles)",
+            "Collaboration / Teamwork",
+            "Communication",
+            "Community Engagement / Volunteering",
+            "Project Management (research, outreach activities)"
+        ]
+    },
+    "certifications": [
+        {
+            "name": "Certified Animal Bite Nurse",
+            "date": "June 2025"
+        },
+        {
+            "name": "Oman Medical Society Board Passer",
+            "date": "2015"
+        },
+        {
+            "name": "Registered Nurse",
+            "date": "June 2008"
+        }
+    ],
+    "research_and_publications": [
+        {
+            "title": "Health Risk Appraisal Of De La Salle Varsity Players Team Sports School year 2007- 2008",
+            "type": "Research Paper"
+        },
+        {
+            "title": "Supervisor- Nurse Relationships and the quality of Nursing Care as Assessed by Staff Nurses Among Public and Private Tertiary Hospitals in Calabarzon, Philippines",
+            "type": "Post-Graduate Study (Ongoing - Proposal Defense Done)"
+        },
+        {
+            "title": "Staff Nurses' Working on 8 Hour and 12 Hour Shifts And Their 3C\u2019S: Basis for Improved Nursing Care Modalities",
+            "type": "Post-Graduate Study",
+            "date": "2015"
+        }
+    ],
+    "professional_affiliations": [
+        {
+            "role": "Research Adviser",
+            "organization": "De La Salle Lipa",
+            "dates": [
+                "SY 2021-2022",
+                "SY 2022-2023",
+                "SY 2023-2024",
+                "SY 2024-2025"
+            ]
+        },
+        {
+            "role": "Adviser",
+            "organization": "Pre-Medical Society Organization, De La Salle Lipa",
+            "dates": [
+                "SY 2023-2024",
+                "SY 2024-2025"
+            ]
+        },
+        {
+            "role": "Member",
+            "organization": "Ang NARS partylist",
+            "date": "July 2024"
+        },
+        {
+            "role": "Adviser",
+            "organization": "Student Government, De La Salle Lipa",
+            "dates": [
+                "SY 2021-2022"
+            ]
+        },
+        {
+            "role": "Member",
+            "organization": "ORNAP",
+            "date": "2016"
+        }
+    ],
+    "community_involvement": [
+        {
+            "activity": "Practicum - Rabies and Animal Bite Research for Tropical Medicine",
+            "date": "June 4, 2025"
+        },
+        {
+            "activity": "Medical Team, First Aiders",
+            "organization": "St. James The Parish, Ibaan Batangas",
+            "date": "Up to present"
+        },
+        {
+            "activity": "Alay Kay Maria: Pagbabago at Pag-asa sa Bawat Handog",
+            "location": "Brgy. San Isidro, Lipa City",
+            "date": "December 18, 2024"
+        },
+        {
+            "activity": "G9 Exposure and Outreach Activity (Adult Companion)",
+            "organization": "Bahay Aruga Center, Sabang Lipa City",
+            "date": "February 19, 2024"
+        }
+    ],
+    "seminars_and_trainings": [
+        {
+            "title": "The Power of Volunteering: Making Difference Within and Beyond",
+            "date": "October 2024"
+        },
+        {
+            "title": "Harnessing the Power of AI in Education: Empowering Lasallian Partners for Tomorrow Classroom",
+            "date": "June 2024"
+        }
+    ]
+}

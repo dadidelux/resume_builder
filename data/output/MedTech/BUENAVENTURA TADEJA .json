@@ -1,0 +1,139 @@
+{
+    "contact_information": {
+        "name": "Buenaventura C. Tadeja, RMT",
+        "address": "Bucal East, Batangas City, Batangas",
+        "phone": "09150240149",
+        "email": "Bientadeja7@gmail.com"
+    },
+    "professional_summary": "To contribute to the highest quality patient care by utilizing my expertise in medical technology to perform accurate and reliable laboratory tests. I am dedicated to providing exceptional service to patients and healthcare professionals while maintaining a strong commitment to professional ethics and patient confidentiality. I am seeking a position where I can make a significant impact on patient outcomes and contribute to the advancement of healthcare.",
+    "work_experience": [
+        {
+            "company": "Metro San Jose Medical Center",
+            "title": "Medical Technologist",
+            "dates": "2023-Present",
+            "responsibilities": [
+                "Perform duties of medical technologist such as but not limited to specimen collection and processing",
+                "Perform procedures like arterial blood gas collection and neonatal and geriatric extraction",
+                "Rotate in different sections of the tertiary laboratory"
+            ]
+        },
+        {
+            "company": "Shalom Medical Diagnostic Center-Rosario",
+            "title": "Medical Technology Intern (Most Proficient Intern)",
+            "dates": "2023",
+            "responsibilities": [
+                "Performed phlebotomy duties and collected specimens from patients for work, school, and medical purposes",
+                "Performed tests in Hematology, Clinical Chemistry, Serology, and Clinical Microscopy section"
+            ]
+        },
+        {
+            "company": "Veterans Memorial Medical Center",
+            "title": "Virtual Medical Technology Intern",
+            "dates": "2022-2023",
+            "responsibilities": [
+                "Completed virtual internship in different sections of the lab such as Phlebotomy, Clinical Chemistry, Bacteriology, Clinical Microscopy, Hematology, Histopathology, Serology, Blood Banking, and Molecular Biology"
+            ]
+        },
+        {
+            "company": "Saint Pascal De Baylon Hospital",
+            "title": "Medical Technology Intern",
+            "dates": "2022",
+            "responsibilities": [
+                "Collected and tested biological samples from patients",
+                "Experienced using the hospital information system for encoding patient results",
+                "Participated in a Blood Donation Drive"
+            ]
+        }
+    ],
+    "education": [
+        {
+            "institution": "Lyceum of the Philippines University- Batangas",
+            "degree": "Bachelor of Science in Medical Laboratory Science",
+            "dates": "2019-2023",
+            "notes": [
+                "Diploma in Phlebotomy (With Distinction)"
+            ]
+        },
+        {
+            "institution": "Occidental Mindoro National High School",
+            "degree": "Senior High School",
+            "dates": "2017-2019",
+            "notes": [
+                "With High Honor"
+            ]
+        },
+        {
+            "institution": "Occidental Mindoro National High School",
+            "degree": "Junior High School",
+            "dates": "2013-2017",
+            "notes": [
+                "With Honor"
+            ]
+        },
+        {
+            "institution": "Mamburao Central School",
+            "degree": "Elementary",
+            "dates": "2007-2013"
+        }
+    ],
+    "skills": {
+        "technical_skills": [
+            "Phlebotomy",
+            "Hematology",
+            "Clinical Chemistry",
+            "Serology",
+            "Clinical Microscopy",
+            "Bacteriology",
+            "Histopathology",
+            "Blood Banking",
+            "Molecular Biology",
+            "Specimen Collection and Processing",
+            "Arterial Blood Gas Collection",
+            "Neonatal Extraction",
+            "Geriatric Extraction",
+            "Hospital Information System (HIS) usage",
+            "Laboratory Testing"
+        ],
+        "soft_skills": [
+            "Effective Communication",
+            "Problem Solving",
+            "Multi-Tasking",
+            "Leadership",
+            "Professional Ethics",
+            "Patient Confidentiality"
+        ]
+    },
+    "certifications": [
+        {
+            "name": "Registered Medical Technologist (RMT)",
+            "issuing_body": "Professional Regulation Commission (Implied)",
+            "date": null
+        },
+        {
+            "name": "Diploma in Phlebotomy",
+            "issuing_body": "Lyceum of the Philippines University- Batangas",
+            "date": "2019-2023 (Concurrent with degree)",
+            "notes": "With Distinction"
+        }
+    ],
+    "professional_development": [
+        {
+            "type": "Webinar",
+            "title": "The Effects of Covid-19 on the Endocrine System",
+            "organizer": "UP Webinar",
+            "date": null
+        },
+        {
+            "type": "Webinar",
+            "title": "Biosafety Program Management",
+            "organizer": "BRAP Webinar 2024 Series No.8",
+            "date": "2024"
+        },
+        {
+            "type": "Seminar",
+            "title": "Blood Donor Selection and Counseling Manual of the National Voluntary Blood Services Program",
+            "organizer": "DOH",
+            "date": null
+        }
+    ]
+}

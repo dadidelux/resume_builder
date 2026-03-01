@@ -1,0 +1,201 @@
+{
+    "contact_information": {
+        "name": "Rainiel Vinzon M. Maala",
+        "address": "0239 Brgy. Pinagkawitan, Lipa City, Batangas, Philippines 4217",
+        "email": "rainielmaala@yahoo.com",
+        "phone": "+63 923 870 3018"
+    },
+    "professional_summary": "To work in a company that will give me an opportunity to share my knowledge that I have learned in the field of Civil Engineering. To acquire a position that will enable me to use my strong organizational skills, educational background, and ability to work well with people.",
+    "work_experience": [
+        {
+            "company": "Malayan Colleges Laguna",
+            "title": "Instructor 4",
+            "start_date": "September 2014",
+            "end_date": "Present",
+            "responsibilities": [
+                "Theory of Structures",
+                "Transportation Engineering",
+                "Hydrology",
+                "Building Design",
+                "Pre-stressed Concrete",
+                "Construction Project Management",
+                "Numerical Methods",
+                "Highway Engineering",
+                "Fluid Mechanics",
+                "Hydraulics",
+                "Earthquake Engineering",
+                "Structural Steel Design",
+                "Geotechnical Engineering",
+                "Engineering Economy",
+                "Structural Concrete Design"
+            ]
+        },
+        {
+            "company": "JB Juanzon Builders Inc.",
+            "title": "Construction Manager",
+            "start_date": "March 23, 2015",
+            "end_date": "March 23, 2016",
+            "responsibilities": [
+                "Attend weekly progress meeting",
+                "Prepare accomplishment report",
+                "Project supervision and coordination",
+                "Prepare as-built drawings",
+                "Prepare safety program",
+                "Site safety officer",
+                "Prepare detailed cost estimate and project"
+            ]
+        },
+        {
+            "company": "Japan Gas Company, JGC Philippines Inc.",
+            "title": "Structural Engineer",
+            "start_date": "February 23, 2014",
+            "end_date": "March 23, 2015",
+            "responsibilities": [
+                "Model steel structure",
+                "Draw 2D and 3D steel structure using TEKLA Structure",
+                "Design modules and pipe racks using STAADProSeries5",
+                "Check and compile calculation sheets"
+            ]
+        },
+        {
+            "company": "D.G. Chico Trading and Construction Corporation",
+            "title": "Materials Engineer 1 / Materials Engineer Consultant",
+            "start_date": "May 2021",
+            "end_date": "Present",
+            "responsibilities": [
+                "Materials Engineer Consultant"
+            ]
+        },
+        {
+            "company": "National University Laguna",
+            "title": "Instructor",
+            "start_date": "December 2020",
+            "end_date": "Present",
+            "responsibilities": [
+                "Steel Design",
+                "Reinforced Concrete Design",
+                "Pre-stressed Concrete",
+                "Surveying",
+                "Earthquake Engineering",
+                "CE Integration",
+                "Bridge Engineering",
+                "Laboratory Subjects",
+                "Construction Management"
+            ]
+        },
+        {
+            "company": "Department of Public Works and Highways, DPWH",
+            "title": "On-the-Job Trainee 1",
+            "start_date": "April 2012",
+            "end_date": "May 2012",
+            "responsibilities": [
+                "Edit, read, and analyze different plans",
+                "Review different project programs",
+                "Observe laying of asphalt",
+                "Create PERT network of different projects"
+            ]
+        }
+    ],
+    "education": [
+        {
+            "institution": "Pamantasan ng Lungsod ng Maynila",
+            "degree": "Masters of Engineering Management Specialization in Construction Management",
+            "start_date": "2015",
+            "end_date": "Present",
+            "honors": null
+        },
+        {
+            "institution": "Malayan Colleges Laguna",
+            "degree": "Bachelor of Science in Civil Engineering",
+            "start_date": "2008",
+            "end_date": "2013",
+            "honors": "Magna Cum Laude"
+        },
+        {
+            "institution": "Lipa Adventist Academy",
+            "degree": "Secondary Level",
+            "start_date": "2004",
+            "end_date": "2008",
+            "honors": "Salutatorian"
+        },
+        {
+            "institution": "Pinagkawitan Elementary School",
+            "degree": "Primary Level",
+            "start_date": "1998",
+            "end_date": "2004",
+            "honors": "First Honorable Mention"
+        }
+    ],
+    "skills": {
+        "technical_skills": [
+            "AutoCAD",
+            "STAAD",
+            "File Manager",
+            "TEKLA Structure",
+            "Navisworks",
+            "Revit Architecture",
+            "Microsoft Word",
+            "Microsoft Excel",
+            "Microsoft PowerPoint",
+            "Adobe PDF"
+        ],
+        "soft_skills": [
+            "Good communication skills",
+            "Organizational skills",
+            "Excellent leadership skills",
+            "Good problem-solving skills",
+            "Open-minded to work in complex environment and projects",
+            "Non-professional license driver"
+        ]
+    },
+    "certifications": [
+        {
+            "name": "Civil Engineering Licensure",
+            "issuing_body": "Professional Regulation Commission (PRC) Philippines",
+            "description": "Passed the licensure examination in Civil Engineering (ENGR. title)",
+            "date_obtained": null
+        },
+        {
+            "name": "Master Plumber Licensure (RMP)",
+            "issuing_body": "Professional Regulation Commission (PRC) Philippines",
+            "description": "Passed the licensure examination in Master Plumber",
+            "date_obtained": null
+        },
+        {
+            "name": "Materials Engineer Licensure (ME1)",
+            "issuing_body": "Department of Public Works and Highways (DPWH)",
+            "description": "Passed the licensure examination in Materials Engineer",
+            "date_obtained": null
+        },
+        {
+            "name": "Safety Officer 2 (SO2)",
+            "issuing_body": null,
+            "description": "Title/designation likely obtained through relevant training/certification (e.g., COSH)",
+            "date_obtained": null
+        },
+        {
+            "name": "REVIT Architectural Software Training",
+            "issuing_body": "MICROCADD Institute Inc.",
+            "description": "Covers 3D Modeling, Rendering, plotting, documentation, and Work-sharing.",
+            "date_obtained": null
+        },
+        {
+            "name": "Construction Safety and Health Occupation Training (COSH)",
+            "issuing_body": "CMDF",
+            "description": "Covers Safety health practices and Preparation of safety program.",
+            "date_obtained": null
+        },
+        {
+            "name": "Computer-Aided Structural Design (STAADPro)",
+            "issuing_body": "CAD Vision Engineering Technologies",
+            "description": "Training in STAADPro software.",
+            "date_obtained": null
+        },
+        {
+            "name": "Cost Estimate (File Manager)",
+            "issuing_body": "CAD Vision Engineering Technologies",
+            "description": "Training in cost estimation using File Manager.",
+            "date_obtained": null
+        }
+    ]
+}

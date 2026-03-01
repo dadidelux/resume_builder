@@ -1,0 +1,96 @@
+{
+    "contact_information": {
+        "name": "KYLA ANGELLI G. CANOSA, RCE, SO2",
+        "address": "Poblacion 1 Cuenca, Batangas",
+        "phone": "+63 920-864-4764",
+        "email": "canosaangelli@gmail.com"
+    },
+    "professional_summary": "To obtain a full-time position as a Project Engineer backed with construction management experiences. Dedicated, detail-oriented professional willing to invest time and effort into any given task. Capable of working independently with minimal supervision, as well as collaboratively within a team.",
+    "work_experience": [
+        {
+            "company": "ABOITIZLAND INC.",
+            "title": "Project Associate, Site Office Engineer",
+            "dates": "February 2024 - Present",
+            "responsibilities": [
+                "Manage Owner-Supplied Materials (OSM) for multiple contractors.",
+                "Coordinate with the Supply Chain team regarding OSM requests, deliveries, and installations.",
+                "Handle and manage windows contractors.",
+                "Maintain and control project documentation.",
+                "Process Pre-Turnover Inspection Closeout Declarations for Housing units.",
+                "Witness inspections and testing for both conventional and pre-cast units."
+            ]
+        },
+        {
+            "company": "CITY ENGINEER\u2019S OFFICE - LIPA CITY",
+            "title": "On-the-job-Trainee",
+            "dates": "August - October 2023",
+            "responsibilities": [
+                "Review technical plans and layouts for commercial, industrial, and residential buildings.",
+                "Conduct ocular inspections of ongoing and completed projects.",
+                "Communicate with owners and project-in-charge to address concerns.",
+                "Process and evaluate Building Permits, COC, CFEI, and Water Connection issuance.",
+                "Assist the public and handle complaints professionally."
+            ]
+        },
+        {
+            "company": "MUNICIPALTY OF CUENCA ENGINEERS OFFICE",
+            "title": "Work Immersion",
+            "dates": "January 2019",
+            "responsibilities": []
+        }
+    ],
+    "education": [
+        {
+            "institution": "BATANGAS STATE UNIVERSITY- THE NATIONAL ENGINEERING UNIVERSITY \u2013 Alangilan Campus",
+            "degree": "BS CIVIL ENGINEERING major in Construction Engineering and Management",
+            "dates": "2019 - 2023"
+        },
+        {
+            "institution": "CUENCA INSTITUTE SENIOR HIGH SCHOOL",
+            "degree": "Science, Technology, Engineering, and Mathematics",
+            "dates": "2017 - 2019"
+        }
+    ],
+    "skills": {
+        "technical_skills": [
+            "Autodesk AutoCAD",
+            "SketchUp",
+            "MS Office Excel",
+            "MS Office PowerPoint",
+            "MS Office Word",
+            "Document Control",
+            "Report and Presentation",
+            "Technical Skills"
+        ],
+        "soft_skills": [
+            "Materials Management",
+            "Project Management",
+            "Result Driven",
+            "Decision-making Skills",
+            "Communication Skills",
+            "Adaptability",
+            "Attention to Detail"
+        ]
+    },
+    "certifications": [
+        {
+            "name": "SAFETY OFFICER II, 40-Hour Construction Occupational Safety and Health",
+            "year": "2023"
+        },
+        {
+            "name": "REINFORCE 2022: An Overview of Basic Civil Engineering Software and Application",
+            "year": "2022"
+        },
+        {
+            "name": "2022 Colloquium on Geotechnical Engineering: Road Slope Engineering UP Institute of Civil Engineering",
+            "year": "2022"
+        }
+    ],
+    "achievements": [
+        {
+            "name": "With High Honors",
+            "institution": "Cuenca Institute Senior Highschool",
+            "academic_year": "2018 - 2019"
+        }
+    ]
+}

@@ -1,0 +1,160 @@
+{
+    "personal_information": {
+        "name": "Brenda Sison",
+        "title": "Registered Civil Engineer, Safety Officer 2",
+        "contact_information": {
+            "address": "48 Martirez St. San Juan Subd. Brgy. Malaruhatan Lian, Batangas",
+            "email": "sisonbrendaa@gmail.com",
+            "phone": "0905 488 1182"
+        }
+    },
+    "professional_summary": "Highly motivated registered civil engineer with months of experience on actual site construction operations as a site and rebar engineer, focusing on the structural integrity and operational aspect of the project. Proficient in engineering softwares and with above average skills on microsoft office programs.",
+    "work_experience": [
+        {
+            "company": "Zuiwin Enterprises and Conctractor",
+            "title": "Field Engineer",
+            "dates": "July 2024 - Present",
+            "responsibilities": [
+                "Conducts daily site supervision",
+                "Handle daily operation on site (land development project) focuses on installation of RCP, other underground utilities, and road concreting",
+                "Weekly evaluation of billings based on actual accomplishment",
+                "Weekly accomplishment report"
+            ]
+        },
+        {
+            "company": "LGU Lian Engineering Office",
+            "title": "Engineering Staff",
+            "dates": "April 2024 - July 2024",
+            "responsibilities": [
+                "Inspection of projects for request of program of works",
+                "Create program of works as requested",
+                "Assist in the process of building permit and occupancy permit",
+                "Any other task assigned by the superior"
+            ]
+        },
+        {
+            "company": "NJBDC Silang, Cavite",
+            "title": "Site/Rebar Engineer",
+            "dates": "July 2023 - January 2024",
+            "responsibilities": [
+                "Conducts daily site supervision",
+                "Prepares cutting list and orderlist for rebars",
+                "Evaluates materials (OSM and CSM) on site",
+                "Review suppliers/research and meet potential suppliers"
+            ]
+        },
+        {
+            "company": "RC Builders Batangas",
+            "title": "On-the-Job Training Staff",
+            "dates": "July 2021 - August 2021",
+            "responsibilities": [
+                "Prepares revisions of plans for SketchUp and AutoCad",
+                "Provides billing of materials"
+            ]
+        }
+    ],
+    "education": [
+        {
+            "institution": "University of Batangas",
+            "degree": "Bachelor's Degree in Civil Engineering",
+            "major": "Structural Engineering",
+            "dates": "2018 \u2013 2022"
+        },
+        {
+            "institution": "Batangas State University - ARASOF",
+            "degree": "Junior Highschool - Senior Highschool",
+            "program": "Science, Technology, Engineering, and Mathematics",
+            "dates": "2012 \u2013 2018"
+        },
+        {
+            "institution": "Malaruhatan Elementary School",
+            "degree": null,
+            "program": null,
+            "dates": "2006-2012"
+        }
+    ],
+    "skills": {
+        "technical_skills": [
+            "Microsoft Office applications (advanced proficiency)",
+            "AutoCad",
+            "Planswift",
+            "SketchUp Software",
+            "Read and interpret design drawing plans",
+            "Computer literate"
+        ],
+        "soft_skills": [
+            "Able to understand and follow oral and written instructions",
+            "Quality writing and communication skills (English and Filipino)",
+            "Strong ability to analyze problems",
+            "Critical thinking",
+            "Mathematical skills",
+            "Fast-learner",
+            "Flexible"
+        ]
+    },
+    "certifications": [
+        {
+            "name": "IIEE Metro North Midyear General Membership Meeting with Technical Seminars with CPD Points",
+            "issuing_body": "Institute of Integrated Electrical Engineers of the Philippines, Inc. Metro North Chapter",
+            "date": "May 18, 2024",
+            "location": "MPIRE Center, Quezon City (via Zoom)"
+        },
+        {
+            "name": "Introduction to Electrical Installation and Maintenance",
+            "issuing_body": "Technical Education and Skills Development Authority (e-TESDA)",
+            "date": "April 24, 2024",
+            "location": null
+        },
+        {
+            "name": "Construction Occupational Safety and Health Training (COSH)",
+            "issuing_body": "JGDC Occupational Safety and Health Consultancy",
+            "date": "March 2022 - April 2022",
+            "location": null
+        },
+        {
+            "name": "Receiving and Responding to Workplace Communication",
+            "issuing_body": "Technical Education and Skills Development Authority (e-TESDA)",
+            "date": "July 2021",
+            "location": null
+        },
+        {
+            "name": "Participating in Workplace Communication",
+            "issuing_body": "Technical Education and Skills Development Authority (e-TESDA)",
+            "date": "July 2021",
+            "location": null
+        },
+        {
+            "name": "Formulation of Municipal Water Supply and Sanitation Master Plan (MWSSMP)",
+            "issuing_body": "Lian Municipal Health Office",
+            "date": "May 21-24, 2024",
+            "location": "Poblacion 2 Lian, Batangas"
+        }
+    ],
+    "achievements": [
+        {
+            "name": "Civil Engineering Licensure Examination Passer",
+            "date": "April 2023",
+            "details": null
+        },
+        {
+            "name": "Department of Science and Technology - Science Education Institute (DOST SEI Scholar)",
+            "date": "2018-2022",
+            "details": null
+        },
+        {
+            "name": "With Honors",
+            "date": "2018",
+            "details": "Batangas State University - ARASOF Nasugbu Campus STEM"
+        }
+    ],
+    "affiliations": [
+        {
+            "organization": "Junior Philippine Institute of Civil Engineers - Batangas Chapter",
+            "dates": "2018-2022"
+        },
+        {
+            "organization": "American Concrete Institute E-Member",
+            "dates": "2022"
+        }
+    ]
+}

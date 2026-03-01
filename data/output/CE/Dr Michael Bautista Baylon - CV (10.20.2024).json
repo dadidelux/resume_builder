@@ -1,0 +1,446 @@
+{
+    "contact_information": {
+        "name": "MICHAEL B. BAYLON",
+        "degrees_and_titles": [
+            "RCE",
+            "D.Hum.",
+            "D.Litt.",
+            "MCHLSD",
+            "M.PICE",
+            "M.IABSE",
+            "M.ISHMII",
+            "M.IFERP",
+            "L.SEAD",
+            "M.PSIA",
+            "M.NRCP"
+        ],
+        "birthdate": "NOVEMBER 16, 1976",
+        "address": "112 TOPAZ STREET, DO\u00d1A JOSEFA VILLAGE, SAMBAT, TANAUAN CITY, BATANGAS",
+        "birthplace": "BRGY. VII, POBLACION, TANAUAN CITY, BATANGAS",
+        "online_profiles": [
+            {
+                "name": "ORCID iD",
+                "url": "https://orcid.org/0000-0003-2021-536X"
+            },
+            {
+                "name": "Scopus Author ID",
+                "id": "57214989297"
+            },
+            {
+                "name": "Web of Science ResearchID",
+                "id": "O-4733-2018"
+            },
+            {
+                "name": "Mendeley Profile",
+                "url": "https://www.mendeley.com/profiles/michael-baylon2/publications/"
+            },
+            {
+                "name": "ResearchGate Profile",
+                "url": "https://www.researchgate.net/profile/Michael_Baylon"
+            }
+        ],
+        "email": null,
+        "phone": null
+    },
+    "professional_summary": "Highly accomplished and extensively experienced Civil and Structural Engineer with multiple doctoral degrees, specializing in Structural Health Monitoring (SHM), Seismic Vulnerability Assessment, and Data Science. Proven expertise in bridge design, vibration analysis, and infrastructure audit, coupled with a strong academic background as a lecturer and prolific researcher. Dedicated to advancing structural engineering practices through innovative research, technical consulting, and mentorship, as evidenced by numerous publications, conference presentations, and thesis project mentoring.",
+    "work_experience": [
+        {
+            "company": "Optimal Laboratories, Inc.",
+            "title": "Vibration Engineer/Specialist | Senior Technical Consultant",
+            "start_date": "November 2023",
+            "end_date": "Present",
+            "responsibilities": [
+                "Specializing in vibration engineering",
+                "Providing senior technical consulting"
+            ]
+        },
+        {
+            "company": "Kyong-Ho Engineering & Architects Co., Ltd",
+            "title": "Bridge Design Engineer | Technical Consultant",
+            "start_date": "March 2022",
+            "end_date": "November 2022",
+            "responsibilities": [
+                "Designing bridges",
+                "Providing technical consulting"
+            ]
+        },
+        {
+            "company": "USHER Technology, Inc.",
+            "title": "Senior Technical Sales & Structural Health Engineer",
+            "start_date": "2020",
+            "end_date": "Present",
+            "responsibilities": [
+                "Leading technical sales efforts",
+                "Performing structural health engineering duties"
+            ]
+        },
+        {
+            "company": "EMBYLON Engineering Design Services",
+            "title": "Owner & Principal Engineer",
+            "start_date": "2020",
+            "end_date": "Present",
+            "responsibilities": [
+                "Owning and managing engineering design services",
+                "Serving as principal engineer"
+            ]
+        },
+        {
+            "company": "Mapua University & USHER Technology",
+            "title": "Senior Science Research Specialist & Structural Health Engineer",
+            "start_date": "2018",
+            "end_date": "2020",
+            "responsibilities": [
+                "Conducting scientific research",
+                "Specializing in structural health engineering"
+            ]
+        },
+        {
+            "company": "Philippine Structural Integrity Monitoring System (Mapua University)",
+            "title": "Science Research Specialist 2",
+            "start_date": "2018",
+            "end_date": "2020",
+            "responsibilities": [
+                "Conducting scientific research related to structural integrity monitoring"
+            ]
+        },
+        {
+            "company": "Mapua University",
+            "title": "Lecturer",
+            "start_date": "2023",
+            "end_date": "2024",
+            "responsibilities": [
+                "Delivering lectures and academic instruction"
+            ]
+        },
+        {
+            "company": "Technological University of the Philippines \u2013 Manila Campus",
+            "title": "Lecturer (Graduate School)",
+            "start_date": "2021",
+            "end_date": "2022",
+            "responsibilities": [
+                "Delivering lectures to graduate students"
+            ]
+        },
+        {
+            "company": "Lyceum of the Philippines University \u2013 Laguna Campus",
+            "title": "Consulting Lecturer",
+            "start_date": "2021",
+            "end_date": "2022",
+            "responsibilities": [
+                "Providing consulting services and delivering lectures"
+            ]
+        },
+        {
+            "company": "Polytechnic University of the Philippines",
+            "title": "Associate Professorial Lecturer 1",
+            "start_date": "2020",
+            "end_date": "Present",
+            "responsibilities": [
+                "Delivering lectures and fulfilling professorial duties"
+            ]
+        },
+        {
+            "company": "Manuel Luis Quezon University",
+            "title": "Lecturer/Instructor",
+            "start_date": "2016",
+            "end_date": "Present",
+            "responsibilities": [
+                "Teaching civil engineering and related subjects"
+            ]
+        },
+        {
+            "company": "Adamson University",
+            "title": "Lecturer/Instructor",
+            "start_date": "2016",
+            "end_date": "2018",
+            "responsibilities": [
+                "Teaching civil engineering and related subjects"
+            ]
+        },
+        {
+            "company": "University of the East \u2013 Manila",
+            "title": "Lecturer/Instructor",
+            "start_date": "2016",
+            "end_date": "2016",
+            "responsibilities": [
+                "Teaching civil engineering and related subjects"
+            ]
+        },
+        {
+            "company": "University of the East \u2013 Caloocan",
+            "title": "Lecturer/Instructor",
+            "start_date": "2013",
+            "end_date": "2016",
+            "responsibilities": [
+                "Teaching civil engineering and related subjects"
+            ]
+        },
+        {
+            "company": "FEU-East Asia College",
+            "title": "Lecturer/Instructor",
+            "start_date": "2010",
+            "end_date": "2013",
+            "responsibilities": [
+                "Teaching civil engineering and related subjects"
+            ]
+        },
+        {
+            "company": "Malayan Colleges Laguna",
+            "title": "Lecturer/Instructor",
+            "start_date": "2008",
+            "end_date": "2009",
+            "responsibilities": [
+                "Teaching civil engineering and related subjects"
+            ]
+        },
+        {
+            "company": "First Asia Institute of Technology and Humanities",
+            "title": "Lecturer/Instructor",
+            "start_date": "2005",
+            "end_date": "2008",
+            "responsibilities": [
+                "Teaching civil engineering and related subjects"
+            ]
+        },
+        {
+            "company": "Christian College of Tanauan",
+            "title": "Lecturer/Instructor",
+            "start_date": "2004",
+            "end_date": "2005",
+            "responsibilities": [
+                "Teaching civil engineering and related subjects"
+            ]
+        },
+        {
+            "company": "Pamantasan ng Lungsod ng Maynila",
+            "title": "Lecturer/Instructor",
+            "start_date": "2003",
+            "end_date": "2004",
+            "responsibilities": [
+                "Teaching civil engineering and related subjects"
+            ]
+        },
+        {
+            "company": "Manuel L. Quezon University",
+            "title": "Lecturer/Instructor",
+            "start_date": "2001",
+            "end_date": "2003",
+            "responsibilities": [
+                "Teaching civil engineering and related subjects"
+            ]
+        }
+    ],
+    "education": [
+        {
+            "institution": "Regent Evangelical College",
+            "degree": "Doctor of Humanities (honoris causa)",
+            "year": "2023",
+            "details": null
+        },
+        {
+            "institution": "Asian Institute of Management",
+            "degree": "Doctor of Philosophy \u2013 Data Science",
+            "year": "Present",
+            "details": "Continuing studies"
+        },
+        {
+            "institution": "Commonwealth Vocational University",
+            "degree": "Doctor of Philosophy \u2013 Structural Engineering (honoris causa)",
+            "year": "2022",
+            "details": null
+        },
+        {
+            "institution": "Regent Evangelical College",
+            "degree": "Doctor of Letters (honoris causa)",
+            "year": "2020",
+            "details": null
+        },
+        {
+            "institution": "Regent Evangelical College",
+            "degree": "Master of Christian Humanities in Leadership and Social Development (honorary)",
+            "year": "2019",
+            "details": null
+        },
+        {
+            "institution": "De La Salle University",
+            "degree": "Master of Science in Civil Engineering",
+            "year": "2018",
+            "details": "Completed Academic Requirements (CAR); Thesis: Reliability Analysis of Bridge Pier using Interval Uncertainty Analysis"
+        },
+        {
+            "institution": "University of the Philippines - Diliman",
+            "degree": "Master of Science in Civil Engineering (Major in Structural Engineering)",
+            "year": "2007",
+            "details": "Completed Academic Requirements (CAR)"
+        },
+        {
+            "institution": "De La Salle University",
+            "degree": "Bachelor of Science in Civil Engineering (Specialization in Structural Engineering)",
+            "year": "1999",
+            "details": null
+        }
+    ],
+    "skills": {
+        "technical_skills": [
+            "Civil Engineering",
+            "Structural Engineering",
+            "Data Science",
+            "Vibration Engineering",
+            "Bridge Design",
+            "Structural Health Monitoring (SHM)",
+            "Seismic Vulnerability Assessment",
+            "Fragility Curves Development",
+            "Pushover Analysis",
+            "Capacity-Spectrum Method",
+            "Interval Uncertainty Analysis",
+            "Multi-Criteria Decision Analysis (MCDA-AHP)",
+            "Earthquake Recording Instrumentation",
+            "Disaster Risk Reduction Management (DRRM)",
+            "Infrastructure Audit",
+            "Numerical Analysis (Linear & Nonlinear)",
+            "Carbon Fiber Reinforced Polymers (CFRP)",
+            "Statistical Analysis (Ordinal Logistic Regression)",
+            "Monte Carlo Simulation",
+            "Reinforced Concrete Design",
+            "Web-based Instructional Materials Development",
+            "Financial Management Tools for Construction",
+            "Soil Parameters Selection for Foundation Engineering",
+            "Structural Integrity Monitoring"
+        ],
+        "soft_skills": [
+            "Leadership",
+            "Mentoring",
+            "Lecturing",
+            "Technical Consulting",
+            "Research & Publication",
+            "Public Speaking",
+            "Project Management",
+            "Scientific Research",
+            "Problem Solving",
+            "Teamwork",
+            "Professionalism",
+            "Communication",
+            "Academic Development",
+            "Curriculum Development"
+        ]
+    },
+    "certifications": [
+        {
+            "name": "Civil Engineer Licensure Examination",
+            "year": "May 2000",
+            "details": "Rating: 86.95"
+        },
+        {
+            "name": "Authorized Managing Officer (AMO)",
+            "year": "September 2014",
+            "details": null
+        }
+    ],
+    "professional_affiliations": [
+        {
+            "organization": "Philippine Institute of Civil Engineers (PICE)",
+            "membership_type": "Member",
+            "since_year": "2001"
+        },
+        {
+            "organization": "International Association of Bridge and Structural Engineers (IABSE)",
+            "membership_type": "Member",
+            "since_year": "2019"
+        },
+        {
+            "organization": "International Society for Structural Health Monitoring of Intelligent Infrastructure (ISHMII)",
+            "membership_type": "Member",
+            "since_year": "2020"
+        },
+        {
+            "organization": "Institute For Engineering Research and Publication (IFERP)",
+            "membership_type": "Member",
+            "since_year": "2020",
+            "id": "PM08943271"
+        },
+        {
+            "organization": "Structural Engineering Association of Davao (SEAD)",
+            "membership_type": "Lifetime Member",
+            "since_year": "2020",
+            "id": "2020-0087860-499-R"
+        },
+        {
+            "organization": "National Research Council of the Philippines (NRCP)",
+            "membership_type": "Regular Member",
+            "since_year": "2020"
+        },
+        {
+            "organization": "Philippine Seismic Isolation Association (PSIA)",
+            "membership_type": "Member & Board Director",
+            "since_year": "2023"
+        }
+    ],
+    "editorial_board_memberships": [
+        {
+            "journal": "International Journal of Science, Technology, Engineering and Mathematics (IJSTEM)",
+            "role": null,
+            "start_year": "2022",
+            "end_year": "Present"
+        },
+        {
+            "journal": "Polaris Global Journal of Scholarly Research and Trends (PGJSRT)",
+            "role": "Associate Editor",
+            "start_year": "2022",
+            "end_year": "Present"
+        },
+        {
+            "journal": "International Research Journal on Science, Technology, Education, and Management (IRJSTEM)",
+            "role": "Developmental Research Specialist",
+            "start_year": "2021",
+            "end_year": "2022"
+        }
+    ],
+    "awards_and_recognitions": [
+        {
+            "name": "BEST PAPER PRESENTATION",
+            "title_of_paper": "STATISTICAL APPROACH IN THE DETERMINATION OF CAUSALITY FACTORS OF SEISMIC CAPACITY OF REINFORCED CONCRETE RESIDENTIAL BUILDINGS",
+            "event": "International Conference on Interdisciplinary Approaches to Sustainable Designs of Future Cities (ICIASDFC)",
+            "date": "October 27-28, 2022",
+            "location": "Jakarta, Indonesia"
+        },
+        {
+            "name": "BEST PAPER PRESENTATION",
+            "title_of_paper": "A NUMERICAL STUDY OF THE PERFORMANCE OF STRUCTURAL ELEMENTS WITH CARBON FIBER REINFORCED POLYMERS (CFRP) USING LINEAR AND NONLINEAR ANALYSES",
+            "event": "International Conference on Civil Engineering, Architecture and Sustainable Infrastructure (ICCEASI - 21)",
+            "date": null,
+            "location": "Virtual Conference"
+        },
+        {
+            "name": "BEST IN ENGINEERING & ARCHITECTURAL DESIGN MINISTRY",
+            "event": "11th Commencement Exercises",
+            "date": "April 25, 2019",
+            "location": "Ikeda Hall, Balay Kalinaw, University of the Philippines, Diliman, Quezon City, Philippines",
+            "details": "Highest Award for School Year 2018-2019"
+        },
+        {
+            "name": "REAL IMPACT AWARD",
+            "event": "Climate Smart and Disaster Resilience ASEAN International Conference",
+            "date": "April 23, 2019",
+            "location": "The Bayleaf Hotel, Intramuros, City of Manila, Philippines",
+            "awarded_by": "The Environmental and Climate Change Research Institute (ECCRI), Harvard Kennedy School Alumni Association of the Philippines (HKSAAP) and the Harvard Club of the Philippines (HCP)"
+        },
+        {
+            "name": "World Council Excellence Award",
+            "date": "November 30, 2018",
+            "location": "Christian Development Academy, Tagaytay City",
+            "details": "APEC Excellence Citation"
+        },
+        {
+            "name": "International Asia-Pacific Excellence Citation World Council Excellence Award Ministry 1st Runner-Up",
+            "details": "Faculty Adviser in the ASEP Student Research Poster Competition",
+            "event": "17th Association of Structural Engineers of the Philippines International Conference (17AIC)",
+            "date": "May 29, 2015",
+            "location": "Marco Polo Hotel, Meralco Avenue, Ortigas Center, Pasig City"
+        },
+        {
+            "name": "Special Incentive Program for Achievers Growth (SIPAG) Awardee",
+            "date": "July 28, 2003",
+            "details": "2nd Semester SY 2002-2003. Certification of Commendation for: exemplary service to the university and laudable work performance as a mentor; continuing enthusiasm for academic and professional growth; personal and work values and attitudes worthy of emulation."
+        }
+    ]
+}

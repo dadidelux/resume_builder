@@ -1,0 +1,95 @@
+{
+    "contact_information": {
+        "name": "GLENDA LEYESA VICERAL",
+        "address": "Pag-asa Taysan, Batangas",
+        "phone": "+63 947 348 2682",
+        "email": "glendaleyesa7@gmail.com"
+    },
+    "professional_summary": "Highly motivated and detail-oriented individual with a strong foundation in basic accounting principles and practices. Demonstrates a keen ability to manage financial records, process transactions and support overall financial and administrative operations. Committed to maintaining accuracy and confidentiality in all financial matters.",
+    "work_experience": [
+        {
+            "title": "Branch Staff/Assistant Branch Manager",
+            "company": "Michel J. Lhuillier Financial Services Inc.",
+            "location": "Ibaan, Batangas",
+            "dates": "June 2013 \u2013 April 2023",
+            "responsibilities": [
+                "Supported the Branch Manager in overseeing daily operations.",
+                "Ensured the accurate and timely completion of all administrative tasks, including month end reporting, documentation, and record keeping.",
+                "Provided smooth processing of transactions while maintaining a positive customer experience.",
+                "Maintained accurate records of all transactions and customer interactions."
+            ]
+        },
+        {
+            "title": "Cashier",
+            "company": "Mang Inasal (Food) SM City Lipa",
+            "location": "Lipa City, Batangas",
+            "dates": "November 2012 \u2013 March 2013",
+            "responsibilities": [
+                "Handled daily cash, credit, and digital transactions with accuracy and efficiency.",
+                "Provided excellent customer service and ensured fast, accurate order processing.",
+                "Assisted in inventory checks and maintained cleanliness and order at the counter area."
+            ]
+        },
+        {
+            "title": "Accounting Staff",
+            "company": "Startollway Corporation",
+            "location": "Lipa City, Batangas",
+            "dates": "July 2012 \u2013 October 2012",
+            "responsibilities": [
+                "Responsible for performing a variety of accounting tasks, including processing transactions, maintaining financial records, preparing reports, and assisting with audits.",
+                "Performed bank reconciliations and ensured accurate recording of tollway transactions.",
+                "Assisted in audits, prepared tax documents, and coordinated with other departments for financial compliance."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "degree": "Bachelor of Science in Business Administration Major in Financial Management",
+            "institution": "Teodoro M. Luansing College of Rosario",
+            "location": "Rosario, Batangas",
+            "dates": "May 2011"
+        }
+    ],
+    "skills": {
+        "technical_skills": [
+            "Accounting",
+            "Data Entry and Management",
+            "QuickBooks (Basic Proficiency)",
+            "Canva",
+            "MS Office",
+            "Google Workspace"
+        ],
+        "soft_skills": [
+            "Customer Service",
+            "Team Collaboration",
+            "Leadership",
+            "Effective Communication"
+        ],
+        "languages": [
+            "English (Fluency)",
+            "Filipino Language (Fluency)"
+        ]
+    },
+    "certifications": [
+        {
+            "name": "Supervisory Development and Leadership Training Program",
+            "issuer": "M. Lhuillier Financial Services Inc.",
+            "date": "March 2016"
+        },
+        {
+            "name": "Seminar- Workshop on Nurturing Work Ethics that Companies Value Most and Excellent Customer Service",
+            "issuer": "M. Lhuillier Financial Services Inc.",
+            "date": "July 2015"
+        },
+        {
+            "name": "Updated Anti-money Laundering Rules & Regulations and The Relevant Company Policies",
+            "issuer": "M. Lhuillier Financial Services Inc.",
+            "date": "May 2015"
+        },
+        {
+            "name": "Know Your Money and Counterfeit Detection Seminar",
+            "issuer": "Bangko Central ng Pilipinas",
+            "date": "May 2014"
+        }
+    ]
+}

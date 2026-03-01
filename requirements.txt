@@ -1,0 +1,26 @@
+# OCR Pipeline
+pdf2image==1.16.3
+easyocr==1.7.0
+pillow>=10.0.0
+numpy>=1.24.0
+spacy>=3.7.0
+opencv-python>=4.8.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Gemini Pipeline
+google-genai>=0.4.0
+pypdf>=4.0.0
+
+# Data Engineering & Analytics
+duckdb>=0.9.0
+pandas>=2.0.0
+matplotlib>=3.8.0
+seaborn>=0.12.0
+plotly>=5.0.0
+nbformat>=4.2.0
+
+# Utilities
+loguru>=0.7.0
+pyyaml>=6.0
+python-dotenv>=1.0.0
